@@ -11,11 +11,11 @@ import com.northfield.cornerbell.domain.model.ComboDeck
 import com.northfield.cornerbell.domain.model.Discipline
 import com.northfield.cornerbell.domain.model.RoundPreset
 import com.northfield.cornerbell.domain.model.Stance
-import java.util.UUID
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import java.util.UUID
 
 @Serializable
 private data class AiCoachJsonResponse(

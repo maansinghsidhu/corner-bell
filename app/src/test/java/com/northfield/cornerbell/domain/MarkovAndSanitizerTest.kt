@@ -6,11 +6,11 @@ import com.northfield.cornerbell.domain.engine.MarkovComboGenerator
 import com.northfield.cornerbell.domain.model.CampExportBundle
 import com.northfield.cornerbell.domain.model.CampSession
 import com.northfield.cornerbell.domain.model.Discipline
-import kotlin.random.Random
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import kotlin.random.Random
 
 class MarkovAndSanitizerTest {
     @Test
