@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Musikschützender AudioFocus-Ducking-Rundentimer mit Messingglocke & 10s-Klopper
+• Handschuhfreundliche radiale Ring-Leinwand & Live-Markov-Kombo-Teleprompter
+• Runden-Zeitlinien-Matrix, benutzerdefinierte Vorlagen & CSV/JSON-Camp-Protokolle
+• Sperrbildschirm-Steuerung, Schnelleinstellungs-Kachel & Glance-Home-Widget
+• Optionales Pro: KI-Fight-Camp-Coach, Cloud-Sync & Bereitschafts-PDF-Berichte

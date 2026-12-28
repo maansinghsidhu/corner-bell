@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">وحدة التحكم</string>
+    <string name="tab_matrix">الصفوف</string>
+    <string name="tab_combos">الضربات</string>
+    <string name="tab_camp">المعسكر</string>
+
+    <string name="badge_pro_active">نسخة احترافية نشطة</string>
+    <string name="badge_upgrade_pro">تصريح احترافي</string>
+    <string name="cd_pro_pass">فتح تصريح CornerBell الاحترافي</string>
+    <string name="cd_settings">فتح الإعدادات والمزامنة السحابية</string>
+    <string name="cd_delete_preset">حذف الإعداد المسبق المخصص</string>
+    <string name="cd_load_preset">تحميل الإعداد المسبق في وحدة التحكم</string>
+    <string name="cd_delete_deck">حذف المجموعة المخصصة</string>
+    <string name="cd_activate_deck">تفعيل مجموعة الضربات</string>
+    <string name="cd_delete_session">حذف جلسة المعسكر</string>
+
+    <string name="phase_ready">جاهز</string>
+    <string name="phase_prep">استعد</string>
+    <string name="phase_round_num">الجولة %1$d / %2$d</string>
+    <string name="phase_warning_10s">جرس التحذير 10 ثوانٍ</string>
+    <string name="phase_rest">استراحة الزاوية</string>
+    <string name="phase_completed">انتهت الجولة</string>
+
+    <string name="glove_tap_hint">انقر على الحلقة للبدء/الإيقاف المؤقت • اضغط مطولاً لإعادة التعيين</string>
+    <string name="label_active_round_matrix">المصفوفة النشطة</string>
+    <string name="label_active_combo_deck">مجموعة النداء</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d نبضة/دقيقة</string>
+
+    <string name="action_start_round">بدء الجرس</string>
+    <string name="action_pause_round">إيقاف الجرس مؤقتاً</string>
+    <string name="action_pause">إيقاف مؤقت</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_skip">تخطي</string>
+    <string name="action_stop">إيقاف</string>
+    <string name="action_next_combo">تركيبة</string>
+    <string name="action_reset">إعادة تعيين</string>
+    <string name="action_cancel">إلغاء</string>
+
+    <string name="toggle_music_ducking">خفض صوت الموسيقى</string>
+    <string name="toggle_voice_callouts">نداءات صوتية</string>
+    <string name="toggle_tempo_bell_bpm">الإقاع %1$d نبضة/دقيقة</string>
+    <string name="console_telemetry_footer">الضربات المطلوبة: %1$d • الإشارة التالية: %2$s</string>
+
+    <string name="matrix_title">مصفوفة الجدول الزمني للجولات</string>
+    <string name="matrix_subtitle">تكوين فترات الجولات، وتحذير الجرس لمدة 10 ثوانٍ، وإيقاع جرس السرعة.</string>
+    <string name="action_new_preset">إعداد مسبق جديد</string>
+    <string name="matrix_total_minutes">الإجمالي %1$d:%2$02d</string>
+    <string name="matrix_legend_line">إعداد %1$ds • عمل %2$ds • جرس التحذير %3$ds • استراحة %4$ds</string>
+    <string name="badge_pyramid_pro">هرم احترافي</string>
+    <string name="preset_detail_line">%1$d جولة • %2$ds عمل / %3$ds استراحة • %4$d نبضة/دقيقة</string>
+
+    <string name="combos_title">مجموعات نداء الضربات</string>
+    <string name="combos_subtitle">تسلسلات ضربات ماركوف مع إشارات الوقوف والدفاع.</string>
+    <string name="action_new_deck">مجموعة جديدة</string>
+    <string name="action_roll_combo">اختيار تركيبة عشوائية</string>
+    <string name="label_callout_cadence_sec">إيقاع النداء: %1$.1f ثانية</string>
+    <string name="label_defense_cue_pct" formatted="false">تكرار إشارة الدفاع: %1$d%%</string>
+    <string name="deck_meta_line">%1$d ضربة • %2$.1f ثانية إيقاع</string>
+
+    <string name="ai_coach_title">مدرب معسكر القتال الذكي</string>
+    <string name="ai_coach_subtitle">مدعوم بواسطة Gemini 2.5 Flash لتحويل ملاحظات التدريب إلى مصفوفات جولات ومجموعات ضربات.</string>
+    <string name="ai_coach_prompt_label">تركيز التدريب أو هدف المعسكر</string>
+    <string name="ai_coach_prompt_hint">مثال: زوايا الدفاع للاعب الأعسر، ركب الاشتباك في المويا تاي</string>
+    <string name="action_generate_ai_plan">إنشاء خطة المدرب</string>
+    <string name="action_apply_ai_plan">حفظ الخطة وتحميل وحدة التحكم</string>
+    <string name="action_unlock_apply_ai_plan">فتح النسخة الاحترافية لحفظ خطة المدرب</string>
+
+    <string name="camp_title">سجل معسكر القتال</string>
+    <string name="camp_subtitle">تتبع حجم التدريب، مؤشر الجهد الإدراكي (RPE)، وتصدير تقارير الصالة الرياضية.</string>
+    <string name="action_log_session">تسجيل التمرين</string>
+    <string name="metric_rounds">الجولات</string>
+    <string name="metric_minutes">الدقائق</string>
+    <string name="metric_avg_rpe">متوسط RPE</string>
+    <string name="action_export_csv">تصدير CSV</string>
+    <string name="action_export_json">تصدير JSON</string>
+    <string name="action_export_pdf">ملف PDF الجاهزية</string>
+    <string name="action_export_pdf_pro">ملف PDF الجاهزية (احترافي)</string>
+    <string name="camp_empty_title">لم يتم تسجيل أي جلسات معسكر بعد</string>
+    <string name="camp_empty_body">قم بتشغيل جولة على وحدة التحكم أو سجل تريناً يدوياً لبناء سجل جاهزيتك.</string>
+    <string name="action_log_first_session">تسجيل الجلسة الأولى</string>
+    <string name="session_stats_line">%1$d جولة • %2$d دقيقة • RPE %3$d/10 • %4$d نبضة/دقيقة</string>
+
+    <string name="pro_sheet_title">CORNERBELL الاحترافي</string>
+    <string name="pro_sheet_subtitle">فتح تخطيط معسكر المدرب الذكي، المزامنة السحابية عبر الأجهزة، مجموعات الضربات غير المحدودة، وتقارير PDF.</string>
+    <string name="pro_pending_notice">عملية الشراء في Google Play بانتظار التأكيد. سيتم فتح النسخة الاحترافية تلقائياً بمجرد إتمامها.</string>
+    <string name="pro_benefit_ai">خطة مدرب المعسكر الذكي ومولد الضربات</string>
+    <string name="pro_benefit_sync">المزامنة السحابية المتعددة الأجهزة عبر تسجيل الدخول بحساب Google</string>
+    <string name="pro_benefit_pdf">تقارير PDF جاهزة للمدرب لجاهزية معسكر القتال</string>
+    <string name="pro_benefit_unlimited">مجموعات ضربات مخصصة غير محدودة وأهرامات جرس الإيقاع</string>
+    <string name="pro_plan_yearly_cta">الاشتراك السنوي الاحترافي — %1$s / سنوية (الأفضل قيمة)</string>
+    <string name="pro_plan_monthly_cta">شهري — %1$s</string>
+    <string name="pro_plan_lifetime_cta">مدى الحياة — %1$s</string>
+    <string name="action_restore_purchases">استعادة المشتريات</string>
+
+    <string name="debug_pro_preview_title">معاينة إصلاح الأخطاء والجودة للنسخة الاحترافية</string>
+    <string name="debug_pro_preview_subtitle">زر تبديل المعاينة المحلية للاختبار بدون إنترنت للميزات الاحترافية.</string>
+
+    <string name="settings_title">الإعدادات والمزامنة</string>
+    <string name="settings_theme_label">مظهر العرض</string>
+    <string name="settings_dynamic_color">الألوان الديناميكية Material You</string>
+    <string name="settings_glove_tap">التحكم بحلقة القفازات بالضغط في أي مكان</string>
+    <string name="settings_cloud_sync_title">المزامنة السحابية الاختيارية</string>
+    <string name="cloud_signed_in_as">تم تسجيل الدخول باسم %1$s</string>
+    <string name="cloud_signed_out_hint" formatted="false">يعمل مؤقت الأساس والسجلات بدون إنترنت بنسبة 100%. سجل الدخول اختيارياً للمزامنة عبر الأجهزة.</string>
+    <string name="action_google_signin">تسجيل الدخول بحساب Google</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+    <string name="action_sync_now">مزامنة الآن</string>
+    <string name="action_privacy_policy">سياسة الخصوصية</string>
+
+    <string name="new_preset_title">إعداد مسبق جديد للجولة</string>
+    <string name="field_preset_name">اسم الإعداد المسبق</string>
+    <string name="field_rounds_count">الجولات: %1$d</string>
+    <string name="field_round_minutes">طول الجولة: %1$d دقيقة</string>
+    <string name="field_rest_seconds">فترة الاستراحة: %1$d ثانية</string>
+    <string name="field_tempo_bpm">جرس الإقاع: %1$d نبضة/دقيقة</string>
+    <string name="field_pyramid_mode">هرم الإقاع التدريجي (احترافي)</string>
+    <string name="action_save_and_load">حفظ وتحميل وحدة التحكم</string>
+
+    <string name="new_deck_title">مجموعة ضربات جديدة</string>
+    <string name="field_deck_name">اسم المجموعة</string>
+    <string name="action_save_deck">حفظ مجموعة الضربات</string>
+
+    <string name="dialog_log_session_title">تسجيل تدريب معسكر القتال</string>
+    <string name="field_session_title">عنوان الجلسة</string>
+    <string name="field_session_minutes">المدة: %1$d دقيقة</string>
+    <string name="field_session_rpe">جهد الجلسة RPE: %1$d / 10</string>
+    <string name="field_session_notes">ملاحظات التدريب أو التقنية</string>
+    <string name="action_save_log">حفظ السجل</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">تمرين ظل 3x3</string>
+    <string name="shortcut_3x3_long">بدء مؤقت الملاكمة 3x3</string>
+    <string name="shortcut_5x3_short">مويا تاي 5x3</string>
+    <string name="shortcut_5x3_long">بدء مؤقت مويا تاي 5x3</string>
+    <string name="notif_channel_timer_name">جولة CornerBell النشطة</string>
+    <string name="notif_channel_timer_desc">مؤقت الجولات على شاشة القفل وأزرار التحكم الصوتي.</string>
+    <string name="widget_description">مؤقت جولات الملاكمة وMMA السريع وملخص المعسكر.</string>
+    <string name="widget_sessions_badge">%1$d سجل</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d نبضة/دقيقة</string>
+    <string name="widget_start_round">بدء الجرس</string>
+</resources>

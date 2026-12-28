@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Pirinç zil & 10s tokmaklı müzik korumalı AudioFocus ducking raund zamanlayıcısı
+• Eldiven dostu radyal ring ekranı & canlı Markov kombo teleprompter
+• Raund zaman çizelgesi matrisi, özel şablonlar & CSV/JSON kamp günlükleri
+• Kilit ekranı kontrolleri, Hızlı Ayarlar Kutucuğu & Glance Ana Ekran Widget'ı
+• İsteğe Bağlı Pro: AI Fight Camp Koçu, Bulut Senkr. & Hazırlık PDF Raporları

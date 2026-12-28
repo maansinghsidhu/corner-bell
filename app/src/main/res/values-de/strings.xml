@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">Konsole</string>
+    <string name="tab_matrix">Matrix</string>
+    <string name="tab_combos">Kombos</string>
+    <string name="tab_camp">Camp</string>
+
+    <string name="badge_pro_active">PRO AKTIV</string>
+    <string name="badge_upgrade_pro">PRO PASS</string>
+    <string name="cd_pro_pass">CornerBell Pro Pass öffnen</string>
+    <string name="cd_settings">Einstellungen und Cloud-Sync öffnen</string>
+    <string name="cd_delete_preset">Benutzerdefinierte Vorlage löschen</string>
+    <string name="cd_load_preset">Vorlage in Konsole laden</string>
+    <string name="cd_delete_deck">Benutzerdefiniertes Deck löschen</string>
+    <string name="cd_activate_deck">Kombinationsdeck aktivieren</string>
+    <string name="cd_delete_session">Campsitzung löschen</string>
+
+    <string name="phase_ready">BEREIT</string>
+    <string name="phase_prep">MACH DICH BEREIT</string>
+    <string name="phase_round_num">RUNDE %1$d / %2$d</string>
+    <string name="phase_warning_10s">10S KLOPPER</string>
+    <string name="phase_rest">RUNDENPAUSE</string>
+    <string name="phase_completed">RUNDE BEENDET</string>
+
+    <string name="glove_tap_hint">Ring antippen zum Starten/Pausieren • Halten zum Zurücksetzen</string>
+    <string name="label_active_round_matrix">AKTIVE MATRIX</string>
+    <string name="label_active_combo_deck">RUF-DECK</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">START GLOCKE</string>
+    <string name="action_pause_round">PAUSE GLOCKE</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Fortsetzen</string>
+    <string name="action_skip">Überspringen</string>
+    <string name="action_stop">Stopp</string>
+    <string name="action_next_combo">Kombo</string>
+    <string name="action_reset">Zurücksetzen</string>
+    <string name="action_cancel">Abbrechen</string>
+
+    <string name="toggle_music_ducking">Musik-Absenkung</string>
+    <string name="toggle_voice_callouts">Sprachansagen</string>
+    <string name="toggle_tempo_bell_bpm">Tempo %1$d BPM</string>
+    <string name="console_telemetry_footer">Aufgerufene Kombos: %1$d • Nächster Ruf: %2$s</string>
+
+    <string name="matrix_title">RUNDEN-ZEITLINIEN-MATRIX</string>
+    <string name="matrix_subtitle">Rundenblöcke, 10s-Klopper-Warnung und Tempoglocken-Takt konfigurieren.</string>
+    <string name="action_new_preset">Neue Vorlage</string>
+    <string name="matrix_total_minutes">Gesamt %1$d:%2$02d</string>
+    <string name="matrix_legend_line">Vorb. %1$ds • Arbeit %2$ds • Klopper %3$ds • Pause %4$ds</string>
+    <string name="badge_pyramid_pro">PRO PYRAMIDE</string>
+    <string name="preset_detail_line">%1$d Runden • %2$ds Arbeit / %3$ds Pause • %4$d BPM</string>
+
+    <string name="combos_title">KOMBO-RUF-DECKS</string>
+    <string name="combos_subtitle">Markov-Ketten-Schlagsequenzen mit Auslage- und Verteidigungsansagen.</string>
+    <string name="action_new_deck">Neues Deck</string>
+    <string name="action_roll_combo">Kombo würfeln</string>
+    <string name="label_callout_cadence_sec">Ansagetakt: %1$.1f s</string>
+    <string name="label_defense_cue_pct" formatted="false">Verteidigungsruf-Häufigkeit: %1$d%%</string>
+    <string name="deck_meta_line">%1$d Schläge • %2$.1f s Takt</string>
+
+    <string name="ai_coach_title">KI-Fight-Camp-Coach</string>
+    <string name="ai_coach_subtitle">Angetrieben von Gemini 2.5 Flash, um Sparring-Notizen in Rundenmatrizen und Kombodecks zu verwandeln.</string>
+    <string name="ai_coach_prompt_label">Sparringsschwerpunkt oder Camp-Ziel</string>
+    <string name="ai_coach_prompt_hint">z.B. Linksauslage-Konterwinkel, Muay-Thai-Clinch-Knie</string>
+    <string name="action_generate_ai_plan">Coach-Plan generieren</string>
+    <string name="action_apply_ai_plan">Plan speichern &amp; Konsole laden</string>
+    <string name="action_unlock_apply_ai_plan">Pro freischalten zum Speichern des Coach-Plans</string>
+
+    <string name="camp_title">FIGHT-CAMP-PROTOKOLL</string>
+    <string name="camp_subtitle">Sparringsvolumen, RPE-Bereitschaft und Fitnessstudio-Berichte exportieren.</string>
+    <string name="action_log_session">Drill protokollieren</string>
+    <string name="metric_rounds">RUNDEN</string>
+    <string name="metric_minutes">MINUTEN</string>
+    <string name="metric_avg_rpe">DURCHSCHN. RPE</string>
+    <string name="action_export_csv">CSV exportieren</string>
+    <string name="action_export_json">JSON exportieren</string>
+    <string name="action_export_pdf">Bereitschafts-PDF</string>
+    <string name="action_export_pdf_pro">Bereitschafts-PDF (Pro)</string>
+    <string name="camp_empty_title">Noch keine Campsitzungen protokolliert</string>
+    <string name="camp_empty_body">Starte eine Runde auf der Konsole oder protokolliere manuell einen Sparringdrill, um dein Bereitschaftsprotokoll aufzubauen.</string>
+    <string name="action_log_first_session">Erste Sitzung protokollieren</string>
+    <string name="session_stats_line">%1$d Runden • %2$d Min • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">KI-Coach-Camp-Plan, geräteübergreifender Cloud-Sync, unbegrenzte Kombobanken und Bereitschafts-PDFs freischalten.</string>
+    <string name="pro_pending_notice">Dein Google Play-Kauf wartet auf Bestätigung. Pro schaltet sich automatisch frei, sobald er genehmigt wurde.</string>
+    <string name="pro_benefit_ai">KI-Fight-Camp-Coach-Plan &amp; Kombo-Generator</string>
+    <string name="pro_benefit_sync">Geräteübergreifender Cloud-Sync via Google-Anmeldung</string>
+    <string name="pro_benefit_pdf">Trainerfertige Fight-Camp-Bereitschafts-PDF-Berichte</string>
+    <string name="pro_benefit_unlimited">Unbegrenzte benutzerdefinierte Kombobanken &amp; Tempoglocken-Pyramiden</string>
+    <string name="pro_plan_yearly_cta">Jährliches Pro — %1$s / Jahr (Bestes Angebot)</string>
+    <string name="pro_plan_monthly_cta">Monatlich — %1$s</string>
+    <string name="pro_plan_lifetime_cta">Auf Lebenszeit — %1$s</string>
+    <string name="action_restore_purchases">Käufe wiederherstellen</string>
+
+    <string name="debug_pro_preview_title">Debug / QA Pro-Vorschau</string>
+    <string name="debug_pro_preview_subtitle">Lokaler Vorschautoggle zum Offline-Testen von Pro-Funktionen.</string>
+
+    <string name="settings_title">EINSTELLUNGEN &amp; SYNC</string>
+    <string name="settings_theme_label">Darstellungsdesign</string>
+    <string name="settings_dynamic_color">Material You Dynamische Farbe</string>
+    <string name="settings_glove_tap">Überall-Tippen Handschuh-Ring-Steuerung</string>
+    <string name="settings_cloud_sync_title">Optionale Cloud-Synchronisierung</string>
+    <string name="cloud_signed_in_as">Angemeldet als %1$s</string>
+    <string name="cloud_signed_out_hint" formatted="false">Kern-Timer und Protokolle funktionieren zu 100 % offline. Melde dich optional an, um geräteübergreifend zu synchronisieren.</string>
+    <string name="action_google_signin">Google-Anmeldung</string>
+    <string name="action_sign_out">Abmelden</string>
+    <string name="action_sync_now">Jetzt synchronisieren</string>
+    <string name="action_privacy_policy">Datenschutzrichtlinie</string>
+
+    <string name="new_preset_title">NEUE RUNDENVORLAGE</string>
+    <string name="field_preset_name">Vorlagenname</string>
+    <string name="field_rounds_count">Runden: %1$d</string>
+    <string name="field_round_minutes">Rundenlänge: %1$d Min</string>
+    <string name="field_rest_seconds">Pausenintervall: %1$d s</string>
+    <string name="field_tempo_bpm">Tempoglocke: %1$d BPM</string>
+    <string name="field_pyramid_mode">Progressive Tempopyramide (Pro)</string>
+    <string name="action_save_and_load">Speichern &amp; Konsole laden</string>
+
+    <string name="new_deck_title">NEUES KOMBODECK</string>
+    <string name="field_deck_name">Deckname</string>
+    <string name="action_save_deck">Kombodeck speichern</string>
+
+    <string name="dialog_log_session_title">Fight-Camp-Drill protokollieren</string>
+    <string name="field_session_title">Sitzungstitel</string>
+    <string name="field_session_minutes">Dauer: %1$d Min</string>
+    <string name="field_session_rpe">Sitzungs-RPE: %1$d / 10</string>
+    <string name="field_session_notes">Sparring- oder Techniknotizen</string>
+    <string name="action_save_log">Protokoll speichern</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">3x3 Schattenboxen</string>
+    <string name="shortcut_3x3_long">3x3 Box-Timer starten</string>
+    <string name="shortcut_5x3_short">5x3 Muay Thai</string>
+    <string name="shortcut_5x3_long">5x3 Muay Thai-Timer starten</string>
+    <string name="notif_channel_timer_name">CornerBell Aktive Runde</string>
+    <string name="notif_channel_timer_desc">Sperrbildschirm-Rundentimer und Audioansagen-Steuerung.</string>
+    <string name="widget_description">Box- &amp; MMA-Rundentimer und Campsummern schnell starten.</string>
+    <string name="widget_sessions_badge">%1$d Protokolle</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">Glocke starten</string>
+</resources>

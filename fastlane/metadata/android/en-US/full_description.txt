@@ -1,0 +1,21 @@
+Train without touching your phone or fighting your music player. CornerBell is a precision boxing combo timer, Muay Thai round timer, and MMA interval bell engineered for real gym floors.
+
+MUSIC-SAFE AUDIOFOCUS DUCKING
+Unlike timers that kill or crash Spotify, CornerBell uses Android transient audio ducking to briefly dip music during spoken combo callouts and bell chimes, then smoothly restores full volume.
+
+GLOVE-FRIENDLY CONSOLE & RADIAL RING
+• Oversized 64dp+ transport controls and tap-anywhere ring control built for 16oz boxing gloves
+• Synthesized brass round bell, wooden 10-second clapper warning, and pulse-synced tempo bell
+• Live strike-combo teleprompter ticker with Markov-chain sequences
+
+ROUND TIMELINE MATRIX & COMBO DECKS
+• Built-in Boxing (3x3, 3x2), Muay Thai (5x3), MMA (3x5), and Heavy Bag HIIT presets
+• Custom round builder with prep, work, 10s clapper, rest, and tempo BPM
+• Weighted Markov combo banks for Orthodox, Southpaw, Muay Thai 8-limbs, and MMA sprawl drills
+• Lock-screen media notification controls, Quick Settings Tile, App Shortcuts, and Glance Home Widget
+
+FIGHT CAMP LOG & PRO TOOLS
+• 100% offline Room training log with RPE tracking and formula-safe CSV/JSON export
+• Optional CornerBell Pro: Gemini 2.5 Flash AI Fight Camp Coach, Google Sign-In multi-device sync, unlimited custom combo banks, progressive tempo-bell pyramids, and coach-ready Readiness PDF reports.
+
+Zero ads. Zero forced sign-up. Built for fighters and coaches.

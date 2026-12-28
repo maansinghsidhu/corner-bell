@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Timer round AudioFocus ducking protetto da musica con campana in ottone & clapper 10s
+• Schermo ring radiale a prova di guanto & teleprompter combo Markov in tempo reale
+• Matrix cronologia round, preset personalizzati & log camp CSV/JSON
+• Controlli schermata di blocco, riquadro impostazioni rapide & widget Glance
+• Pro opzionale: Coach IA Fight Camp, Cloud Sync & report PDF di prontezza

@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Chrono avec atténuation audio sécurisée, cloche en bronze et clapper 10s
+• Anneau radial pour gants et téléprompteur de combos Markov en direct
+• Matrice de chronogramme des rounds, préréglages et journaux CSV/JSON
+• Commandes sur écran de verrouillage, Quick Settings Tile et Widget Glance
+• Pro optionnel : Coach IA de camp, synchro cloud et rapports PDF de préparation

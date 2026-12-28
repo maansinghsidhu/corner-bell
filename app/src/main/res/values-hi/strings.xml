@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">कंसोल</string>
+    <string name="tab_matrix">मैट्रिक्स</string>
+    <string name="tab_combos">कॉम्बोस</string>
+    <string name="tab_camp">शिविर</string>
+
+    <string name="badge_pro_active">प्रो सक्रिय</string>
+    <string name="badge_upgrade_pro">प्रो पास</string>
+    <string name="cd_pro_pass">कॉर्नरबेल प्रो पास खोलें</string>
+    <string name="cd_settings">सेटिंग्स और क्लाउड सिंक खोलें</string>
+    <string name="cd_delete_preset">कस्टम प्रीसेट हटाएं</string>
+    <string name="cd_load_preset">कंसोल में प्रीसेट लोड करें</string>
+    <string name="cd_delete_deck">कस्टम डेक हटाएं</string>
+    <string name="cd_activate_deck">कॉम्बो डेक सक्रिय करें</string>
+    <string name="cd_delete_session">शिविर सत्र हटाएं</string>
+
+    <string name="phase_ready">तैयार</string>
+    <string name="phase_prep">तैयार हो जाओ</string>
+    <string name="phase_round_num">राउंड %1$d / %2$d</string>
+    <string name="phase_warning_10s">10 सेक क्लैपर</string>
+    <string name="phase_rest">कोने में विश्राम</string>
+    <string name="phase_completed">घंटी पूर्ण</string>
+
+    <string name="glove_tap_hint">शुरू/रोकने के लिए रिंग टैप करें • रीसेट के लिए दबाए रखें</string>
+    <string name="label_active_round_matrix">सक्रिय मैट्रिक्स</string>
+    <string name="label_active_combo_deck">कॉलआउट डेक</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d बीपीएम</string>
+
+    <string name="action_start_round">घंटी शुरू करें</string>
+    <string name="action_pause_round">घंटी रोकें</string>
+    <string name="action_pause">रोकें</string>
+    <string name="action_resume">पुनः आरंभ करें</string>
+    <string name="action_skip">छोड़ें</string>
+    <string name="action_stop">बंद करें</string>
+    <string name="action_next_combo">कॉम्बो</string>
+    <string name="action_reset">रीसेट</string>
+    <string name="action_cancel">रद्द करें</string>
+
+    <string name="toggle_music_ducking">संगीत डकिंग</string>
+    <string name="toggle_voice_callouts">वॉइस कॉलआउट</string>
+    <string name="toggle_tempo_bell_bpm">टेम्पो %1$d बीपीएम</string>
+    <string name="console_telemetry_footer">कॉल किए गए कॉम्बो: %1$d • अगला संकेत: %2$s</string>
+
+    <string name="matrix_title">राउंड टाइमलाइन मैट्रिक्स</string>
+    <string name="matrix_subtitle">राउंड ब्लॉक, 10s क्लैपर चेतावनी और टेम्पो-घंटी ताल कॉन्फ़िगर करें।</string>
+    <string name="action_new_preset">नया प्रीसेट</string>
+    <string name="matrix_total_minutes">कुल %1$d:%2$02d</string>
+    <string name="matrix_legend_line">तैयारी %1$ds • कार्य %2$ds • क्लैपर %3$ds • विश्राम %4$ds</string>
+    <string name="badge_pyramid_pro">प्रो पिरामिड</string>
+    <string name="preset_detail_line">%1$d राउंड • %2$ds कार्य / %3$ds विश्राम • %4$d बीपीएम</string>
+
+    <string name="combos_title">कॉम्बो कॉलआउट डेक्स</string>
+    <string name="combos_subtitle">रुझान और बचाव संकेतों के साथ मार्कोव-चेन स्ट्राइक अनुक्रम।</string>
+    <string name="action_new_deck">नया डेक</string>
+    <string name="action_roll_combo">कॉम्बो रोल करें</string>
+    <string name="label_callout_cadence_sec">कॉलआउट ताल: %1$.1f s</string>
+    <string name="label_defense_cue_pct" formatted="false">बचाय संकेत आवृत्ति: %1$d%%</string>
+    <string name="deck_meta_line">%1$d स्ट्राइक्स • %2$.1f s ताल</string>
+
+    <string name="ai_coach_title">AI फाइट कैंप कोच</string>
+    <string name="ai_coach_subtitle">स्पारिंग नोट्स को राउंड मैट्रिक्स और कॉम्बो डेक में बदलने के लिए जेमिनी 2.5 फ्लैश द्वारा संचालित।</string>
+    <string name="ai_coach_prompt_label">स्पारिंग फोकस या कैंप लक्ष्य</string>
+    <string name="ai_coach_prompt_hint">उदा. साउथपा काउंटर एंगल, मुआ थाई क्लिनच घुटने</string>
+    <string name="action_generate_ai_plan">कोच प्लान जेनरेट करें</string>
+    <string name="action_apply_ai_plan">प्लान सहेजें और कंसोल लोड करें</string>
+    <string name="action_unlock_apply_ai_plan">कोच प्लान सहेजने के लिए प्रो अनलॉक करें</string>
+
+    <string name="camp_title">फाइट कैंप लॉग</string>
+    <string name="camp_subtitle">स्पारिंग वॉल्यूम, आरपीई तत्परता और जिम रिपोर्ट निर्यात ट्रैक करें।</string>
+    <string name="action_log_session">ड्रिल लॉग करें</string>
+    <string name="metric_rounds">राउंड</string>
+    <string name="metric_minutes">मिनट</string>
+    <string name="metric_avg_rpe">औसत आरपीई</string>
+    <string name="action_export_csv">CSV निर्यात करें</string>
+    <string name="action_export_json">JSON निर्यात करें</string>
+    <string name="action_export_pdf">तैयारी PDF</string>
+    <string name="action_export_pdf_pro">तैयारी PDF (प्रो)</string>
+    <string name="camp_empty_title">अभी तक कोई कैंप सत्र लॉग नहीं किया गया</string>
+    <string name="camp_empty_body">अपनी तैयारी लॉग बनाने के लिए कंसोल पर एक राउंड चलाएं या मैन्युअल रूप से स्पारिंग ड्रिल लॉग करें।</string>
+    <string name="action_log_first_session">पहला सत्र लॉग करें</string>
+    <string name="session_stats_line">%1$d राउंड • %2$d मिनट • RPE %3$d/10 • %4$d बीपीएम</string>
+
+    <string name="pro_sheet_title">कॉर्नरबेल प्रो</string>
+    <string name="pro_sheet_subtitle">AI कोच कैंप प्लानिंग, मल्टी-डिफ़ाइस क्लाउड सिंक, असीमित कॉम्बो बैंक और तत्परता PDF अनलॉक करें।</string>
+    <string name="pro_pending_notice">आपकी Google Play खरीद पुष्टि की प्रतीक्षा कर रही है। स्पष्ट होने पर प्रो स्वतः अनलॉक हो जाता है।</string>
+    <string name="pro_benefit_ai">AI फाइट कैंप कोच प्लान और कॉम्बो जेनरेटर</string>
+    <string name="pro_benefit_sync">Google साइन-इन के माध्यम से मल्टी-डिफ़ाइस क्लाउड सिंक</string>
+    <string name="pro_benefit_pdf">कोच-तैयार फाइट कैंप तत्परता PDF रिपोर्ट</string>
+    <string name="pro_benefit_unlimited">असीमित कस्टम कॉम्बो बैंक और टेम्पो-घंटी पिरामिड</string>
+    <string name="pro_plan_yearly_cta">वार्षिक प्रो — %1$s / वर्ष (सर्वोत्तम मूल्य)</string>
+    <string name="pro_plan_monthly_cta">मासिक — %1$s</string>
+    <string name="pro_plan_lifetime_cta">आजीवन — %1$s</string>
+    <string name="action_restore_purchases">खरीद पुनर्स्थापित करें</string>
+
+    <string name="debug_pro_preview_title">डिबग / QA प्रो पूर्वावलोकन</string>
+    <string name="debug_pro_preview_subtitle">प्रो सुविधाओं के ऑफ़लाइन परीक्षण के लिए स्थानीय पूर्वावलोकन टॉगल।</string>
+
+    <string name="settings_title">सेटिंग्स और सिंक</string>
+    <string name="settings_theme_label">प्रदर्शन थीम</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="settings_glove_tap">कहीं भी टैप करें ग्लोव रिंग कंट्रोल</string>
+    <string name="settings_cloud_sync_title">वैकल्पिक क्लाउड सिंक</string>
+    <string name="cloud_signed_in_as">%1$s के रूप में साइन इन हैं</string>
+    <string name="cloud_signed_out_hint" formatted="false">कोरタイマー और लॉग 100% ऑफ़लाइन काम करते हैं। उपकरणों में सिंक करने के लिए वैकल्पिक रूप से साइन इन करें।</string>
+    <string name="action_google_signin">Google साइन-इन</string>
+    <string name="action_sign_out">साइन आउट</string>
+    <string name="action_sync_now">अभी सिंक करें</string>
+    <string name="action_privacy_policy">गोपनीयता नीति</string>
+
+    <string name="new_preset_title">नया राउंड प्रीसेट</string>
+    <string name="field_preset_name">प्रीसेट नाम</string>
+    <string name="field_rounds_count">राउंड: %1$d</string>
+    <string name="field_round_minutes">राउंड लंबाई: %1$d मिनट</string>
+    <string name="field_rest_seconds">विश्राम अंतराल: %1$d s</string>
+    <string name="field_tempo_bpm">टेम्पो घंटी: %1$d बीपीएम</string>
+    <string name="field_pyramid_mode">प्रगतिशील टेम्पो पिरामिड (प्रो)</string>
+    <string name="action_save_and_load">सहेजें और कंसोल लोड करें</string>
+
+    <string name="new_deck_title">नया कॉम्बो डेक</string>
+    <string name="field_deck_name">डेक नाम</string>
+    <string name="action_save_deck">कॉम्बो डेक सहेजें</string>
+
+    <string name="dialog_log_session_title">फाइट कैंप ड्रिल लॉग करें</string>
+    <string name="field_session_title">सत्र शीर्षक</string>
+    <string name="field_session_minutes">अवधि: %1$d मिनट</string>
+    <string name="field_session_rpe">सत्र RPE: %1$d / 10</string>
+    <string name="field_session_notes">स्पारिंग या तकनीक नोट्स</string>
+    <string name="action_save_log">लॉग सहेजें</string>
+
+    <string name="tile_quick_round_label">कॉर्नरबेल 3x3</string>
+    <string name="shortcut_3x3_short">3x3 शैडोबॉक्स</string>
+    <string name="shortcut_3x3_long">3x3 बॉक्सिंग टाइमर शुरू करें</string>
+    <string name="shortcut_5x3_short">5x3 मुआ थाई</string>
+    <string name="shortcut_5x3_long">5x3 मुआ थाई टाइमर शुरू करें</string>
+    <string name="notif_channel_timer_name">कॉर्नरबेल सक्रिय राउंड</string>
+    <string name="notif_channel_timer_desc">लॉक-स्क्रीन राउंड टाइमर और ऑडियो कॉलआउट नियंत्रण।</string>
+    <string name="widget_description">त्वरित-लॉन्च बॉक्सिंग और MMA राउंड टाइमर और कैंप सारांश।</string>
+    <string name="widget_sessions_badge">%1$d लॉग</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d बीपीएम</string>
+    <string name="widget_start_round">घंटी शुरू करें</string>
+</resources>

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">콘솔</string>
+    <string name="tab_matrix">매트릭스</string>
+    <string name="tab_combos">콤보</string>
+    <string name="tab_camp">캠프</string>
+
+    <string name="badge_pro_active">PRO 활성화</string>
+    <string name="badge_upgrade_pro">PRO 패스</string>
+    <string name="cd_pro_pass">CornerBell Pro 패스 열기</string>
+    <string name="cd_settings">설정 및 클라우드 동기화 열기</string>
+    <string name="cd_delete_preset">사용자 정의 프리셋 삭제</string>
+    <string name="cd_load_preset">프리셋을 콘솔에 불러오기</string>
+    <string name="cd_delete_deck">사용자 정의 덱 삭제</string>
+    <string name="cd_activate_deck">콤보 덱 활성화</string>
+    <string name="cd_delete_session">캠프 세션 삭제</string>
+
+    <string name="phase_ready">준비</string>
+    <string name="phase_prep">시작 전</string>
+    <string name="phase_round_num">라운드 %1$d / %2$d</string>
+    <string name="phase_warning_10s">10초 클라퍼</string>
+    <string name="phase_rest">휴식</string>
+    <string name="phase_completed">벨 완료</string>
+
+    <string name="glove_tap_hint">링을 탭하여 시작/일시정지 • 길게 눌러 리셋</string>
+    <string name="label_active_round_matrix">활성 매트릭스</string>
+    <string name="label_active_combo_deck">콜아웃 덱</string>
+    <string name="preset_compact_stats">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">벨 시작</string>
+    <string name="action_pause_round">벨 일시정지</string>
+    <string name="action_pause">일시정지</string>
+    <string name="action_resume">재개</string>
+    <string name="action_skip">건너뛰기</string>
+    <string name="action_stop">중지</string>
+    <string name="action_next_combo">콤보</string>
+    <string name="action_reset">리셋</string>
+    <string name="action_cancel">취소</string>
+
+    <string name="toggle_music_ducking">음악 더킹</string>
+    <string name="toggle_voice_callouts">음성 콜아웃</string>
+    <string name="toggle_tempo_bell_bpm">템포 %1$d BPM</string>
+    <string name="console_telemetry_footer">콜아웃 콤보: %1$d • 다음 지시: %2$s</string>
+
+    <string name="matrix_title">라운드 타임라인 매트릭스</string>
+    <string name="matrix_subtitle">라운드 블록, 10초 클라퍼 경고, 템포 벨 박자를 설정합니다.</string>
+    <string name="action_new_preset">새 프리셋</string>
+    <string name="matrix_total_minutes">합계 %1$d:%2$02d</string>
+    <string name="matrix_legend_line">준비 %1$ds • 작업 %2$ds • 클라퍼 %3$ds • 휴식 %4$ds</string>
+    <string name="badge_pyramid_pro">PRO 피라미드</string>
+    <string name="preset_detail_line">%1$d라운드 • %2$ds 작업 / %3$ds 휴식 • %4$d BPM</string>
+
+    <string name="combos_title">콤보 콜아웃 덱</string>
+    <string name="combos_subtitle">스탠스와 방어 큐가 포함된 마르코프 체인 타격 시퀀스.</string>
+    <string name="action_new_deck">새 덱</string>
+    <string name="action_roll_combo">콤보 롤</string>
+    <string name="label_callout_cadence_sec">콜아웃 간격: %1$.1f초</string>
+    <string name="label_defense_cue_pct" formatted="false">방어 큐 빈도: %1$d%%</string>
+    <string name="deck_meta_line">%1$d 타격 • %2$.1f초 간격</string>
+
+    <string name="ai_coach_title">AI 파이트 캠프 코치</string>
+    <string name="ai_coach_subtitle">Gemini 2.5 Flash를 활용하여 스파링 노트를 라운드 매트릭스 및 콤보 덱으로 변환합니다.</string>
+    <string name="ai_coach_prompt_label">스파링 초점 또는 캠프 목표</string>
+    <string name="ai_coach_prompt_hint">예: 사우스포 카운터 앵글, 무에타이 클린치 니킥</string>
+    <string name="action_generate_ai_plan">코치 플랜 생성</string>
+    <string name="action_apply_ai_plan">플랜 저장 &amp; 콘솔에 불러오기</string>
+    <string name="action_unlock_apply_ai_plan">Pro로 업그레이드하고 코치 플랜 저장</string>
+
+    <string name="camp_title">파이트 캠프 로그</string>
+    <string name="camp_subtitle">스파링 볼륨, RPE 피로도, 체육관 리포트 내보내기를 추적합니다.</string>
+    <string name="action_log_session">드릴 기록</string>
+    <string name="metric_rounds">라운드</string>
+    <string name="metric_minutes">분</string>
+    <string name="metric_avg_rpe">평균 RPE</string>
+    <string name="action_export_csv">CSV 내보내기</string>
+    <string name="action_export_json">JSON 내보내기</string>
+    <string name="action_export_pdf">컨디션 PDF</string>
+    <string name="action_export_pdf_pro">컨디션 PDF (Pro)</string>
+    <string name="camp_empty_title">기록된 캠프 세션이 없습니다</string>
+    <string name="camp_empty_body">콘솔에서 the 라운드를 실행하거나 스파링 드릴을 수동으로 기록하여 컨디션 로그를 만드세요.</string>
+    <string name="action_log_first_session">첫 세션 기록</string>
+    <string name="session_stats_line">%1$d라운드 • %2$d분 • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">AI 파이트 캠프 코치 플랜, 멀티 디바이스 클라우드 동기화, 무제한 콤보 뱅크, 컨디션 PDF 리포트의 잠금을 해제합니다.</string>
+    <string name="pro_pending_notice">Google Play 구매 확인 대기 중입니다. 완료되면 Pro가 자동으로 활성화됩니다.</string>
+    <string name="pro_benefit_ai">AI 파이트 캠프 코치 플랜 &amp; 콤보 생성기</string>
+    <string name="pro_benefit_sync">Google 로그인을 통한 멀티 디바이스 클라우드 동기화</string>
+    <string name="pro_benefit_pdf">코치용 파이트 캠프 컨디션 PDF 리포트</string>
+    <string name="pro_benefit_unlimited">무제한 사용자 정의 콤보 뱅크 &amp; 템포 벨 피라미드</string>
+    <string name="pro_plan_yearly_cta">연간 Pro — %1$s / 년 (최고 가성비)</string>
+    <string name="pro_plan_monthly_cta">월간 — %1$s</string>
+    <string name="pro_plan_lifetime_cta">평생 소장 — %1$s</string>
+    <string name="action_restore_purchases">구매 복원</string>
+
+    <string name="debug_pro_preview_title">디버그 / QA Pro 미리보기</string>
+    <string name="debug_pro_preview_subtitle">오프라인 Pro 기능 테스트용 로컬 미리보기 토글.</string>
+
+    <string name="settings_title">설정 &amp; 동기화</string>
+    <string name="settings_theme_label">디스플레이 테마</string>
+    <string name="settings_dynamic_color">Material You 다이나믹 컬러</string>
+    <string name="settings_glove_tap">어디서나 탭하는 글러브 링 컨트롤</string>
+    <string name="settings_cloud_sync_title">선택적 클라우드 동기화</string>
+    <string name="cloud_signed_in_as">%1$s(으)로 로그인됨</string>
+    <string name="cloud_signed_out_hint" formatted="false">타이머와 로그는 100% 오프라인으로 작동합니다. 기기 간에 동기화하려면 선택적으로 로그인하세요.</string>
+    <string name="action_google_signin">Google 로그인</string>
+    <string name="action_sign_out">로그아웃</string>
+    <string name="action_sync_now">지금 동기화</string>
+    <string name="action_privacy_policy">개인정보 처리방침</string>
+
+    <string name="new_preset_title">새 라운드 프리셋</string>
+    <string name="field_preset_name">프리셋 이름</string>
+    <string name="field_rounds_count">라운드 수: %1$d</string>
+    <string name="field_round_minutes">라운드 길이: %1$d분</string>
+    <string name="field_rest_seconds">휴식 간격: %1$d초</string>
+    <string name="field_tempo_bpm">템포 벨: %1$d BPM</string>
+    <string name="field_pyramid_mode">프로그레시브 템포 피라미드 (Pro)</string>
+    <string name="action_save_and_load">저장 &amp; 콘솔에 불러오기</string>
+
+    <string name="new_deck_title">새 콤보 덱</string>
+    <string name="field_deck_name">덱 이름</string>
+    <string name="action_save_deck">콤보 덱 저장</string>
+
+    <string name="dialog_log_session_title">파이트 캠프 드릴 기록</string>
+    <string name="field_session_title">세션 제목</string>
+    <string name="field_session_minutes">시간: %1$d분</string>
+    <string name="field_session_rpe">세션 RPE: %1$d / 10</string>
+    <string name="field_session_notes">스파링 또는 기술 노트</string>
+    <string name="action_save_log">로그 저장</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">3x3 섀도우</string>
+    <string name="shortcut_3x3_long">3x3 복싱 타이머 시작</string>
+    <string name="shortcut_5x3_short">5x3 무에타이</string>
+    <string name="shortcut_5x3_long">5x3 무에타이 타이머 시작</string>
+    <string name="notif_channel_timer_name">CornerBell 활성 라운드</string>
+    <string name="notif_channel_timer_desc">잠금 화면 라운드 타이머 및 음성 콜아웃 컨트롤.</string>
+    <string name="widget_description">빠른 실행 복싱 &amp; MMA 라운드 타이머 및 캠프 요약.</string>
+    <string name="widget_sessions_badge">%1$d개 로그</string>
+    <string name="widget_format_line">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">벨 시작</string>
+</resources>

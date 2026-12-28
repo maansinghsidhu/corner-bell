@@ -1,0 +1,21 @@
+Entrena sin tocar tu teléfono ni pelear con tu reproductor de música. CornerBell es un temporizador de precisión para boxeo, Muay Thai y MMA diseñado para gimnasios reales.
+
+ATENUACIÓN MUSICAL SEGURA
+A diferencia de los temporizadores que silencian o cierran Spotify, CornerBell utiliza la atenuación de audio de Android para bajar brevemente la música durante los anuncios y campanadas, restaurando el volumen con suavidad.
+
+CONSOLA Y ANILLO TÁCTIL PARA GUANTES
+• Controles de gran tamaño (64dp+) y control táctil en el anillo para guantes de 16oz
+• Campana de bronce sintetizada, advertencia de clapper de 10 segundos y campana de tempo
+• Teleprompter en vivo con secuencias de Markov
+
+MATRIZ DE ASALTOS Y MAZOS DE COMBOS
+• Preajustes para Boxeo (3x3, 3x2), Muay Thai (5x3), MMA (3x5) y HIIT
+• Creador personalizado con preparación, trabajo, clapper, descanso y BPM de tempo
+• Bancos de combos ponderados por Markov para Ortodoxo, Zurdo, Muay Thai y MMA
+• Controles multimedia en pantalla de bloqueo, Quick Settings Tile y Widget Glance
+
+REGISTRO DE CAMPAMENTO Y PRO
+• Historial Room 100% offline con seguimiento RPE y exportación CSV/JSON segura
+• CornerBell Pro opcional: Entrenador IA Gemini 2.5 Flash, sincronización en la nube, mazos ilimitados y PDFs de preparación.
+
+Cero anuncios. Cero registros obligatorios. Creado para luchadores y entrenadores.

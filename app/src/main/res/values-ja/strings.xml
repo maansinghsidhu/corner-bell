@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">コンソール</string>
+    <string name="tab_matrix">マトリクス</string>
+    <string name="tab_combos">コンボ</string>
+    <string name="tab_camp">キャンプ</string>
+
+    <string name="badge_pro_active">PRO 有効</string>
+    <string name="badge_upgrade_pro">PRO パス</string>
+    <string name="cd_pro_pass">CornerBell Pro パスを開く</string>
+    <string name="cd_settings">設定とクラウド同期を開く</string>
+    <string name="cd_delete_preset">カスタムプリセットを削除</string>
+    <string name="cd_load_preset">プリセットをコンソールに読み込む</string>
+    <string name="cd_delete_deck">カスタムデッキを削除</string>
+    <string name="cd_activate_deck">コンボデッキを有効化</string>
+    <string name="cd_delete_session">キャンプセッションを削除</string>
+
+    <string name="phase_ready">準備完了</string>
+    <string name="phase_prep">まもなく開始</string>
+    <string name="phase_round_num">ラウンド %1$d / %2$d</string>
+    <string name="phase_warning_10s">残り10秒クラッパー</string>
+    <string name="phase_rest">インターバル</string>
+    <string name="phase_completed">ベル完了</string>
+
+    <string name="glove_tap_hint">リングをタップで開始/一時停止 • 長押しでリセット</string>
+    <string name="label_active_round_matrix">アクティブマトリクス</string>
+    <string name="label_active_combo_deck">コールアウトデッキ</string>
+    <string name="preset_compact_stats">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">ベル開始</string>
+    <string name="action_pause_round">ベル一時停止</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_skip">スキップ</string>
+    <string name="action_stop">停止</string>
+    <string name="action_next_combo">コンボ</string>
+    <string name="action_reset">リセット</string>
+    <string name="action_cancel">キャンセル</string>
+
+    <string name="toggle_music_ducking">音楽ダッキング</string>
+    <string name="toggle_voice_callouts">音声コールアウト</string>
+    <string name="toggle_tempo_bell_bpm">テンポ %1$d BPM</string>
+    <string name="console_telemetry_footer">コンボコール: %1$d • 次の指示: %2$s</string>
+
+    <string name="matrix_title">ラウンドタイムラインマトリクス</string>
+    <string name="matrix_subtitle">ラウンドブロック、10秒クラッパー警告、テンポベルの拍子を設定します。</string>
+    <string name="action_new_preset">新規プリセット</string>
+    <string name="matrix_total_minutes">合計 %1$d:%2$02d</string>
+    <string name="matrix_legend_line">準備 %1$ds • 作業 %2$ds • クラッパー %3$ds • 休憩 %4$ds</string>
+    <string name="badge_pyramid_pro">PRO ピラミッド</string>
+    <string name="preset_detail_line">%1$dラウンド • %2$ds作業 / %3$ds休憩 • %4$d BPM</string>
+
+    <string name="combos_title">コンボコールアウトデッキ</string>
+    <string name="combos_subtitle">スタンスとディフェンスキューを備えたマルコフ連鎖打撃シーケンス。</string>
+    <string name="action_new_deck">新規デッキ</string>
+    <string name="action_roll_combo">コンボロール</string>
+    <string name="label_callout_cadence_sec">コールアウト間隔: %1$.1f秒</string>
+    <string name="label_defense_cue_pct" formatted="false">ディフェンスキュー頻度: %1$d%%</string>
+    <string name="deck_meta_line">%1$d打撃 • %2$.1f秒間隔</string>
+
+    <string name="ai_coach_title">AIファイトキャンプコーチ</string>
+    <string name="ai_coach_subtitle">Gemini 2.5 Flashを活用し、スパーリングのノートをラウンドマトリクスとコンボデッキに変換します。</string>
+    <string name="ai_coach_prompt_label">スパーリングの焦点またはキャンプの目標</string>
+    <string name="ai_coach_prompt_hint">例: サウスポーのカウンターアングル、ムエタイの首相撲の膝蹴り</string>
+    <string name="action_generate_ai_plan">コーチプランを生成</string>
+    <string name="action_apply_ai_plan">プランを保存 &amp; コンソールに読み込む</string>
+    <string name="action_unlock_apply_ai_plan">Proにアップグレードしてコーチプランを保存</string>
+
+    <string name="camp_title">ファイトキャンプログ</string>
+    <string name="camp_subtitle">スパーリングのボリューム、RPE疲労度、ジムレポートのエクスポートを追跡します。</string>
+    <string name="action_log_session">ドリルを記録</string>
+    <string name="metric_rounds">ラウンド</string>
+    <string name="metric_minutes">分</string>
+    <string name="metric_avg_rpe">平均RPE</string>
+    <string name="action_export_csv">CSVエクスポート</string>
+    <string name="action_export_json">JSONエクスポート</string>
+    <string name="action_export_pdf">コンディションPDF</string>
+    <string name="action_export_pdf_pro">コンディションPDF (Pro)</string>
+    <string name="camp_empty_title">キャンプセッションがまだ記録されていません</string>
+    <string name="camp_empty_body">コンソールでラウンドを実行するか、スパーリングドリルを手動で記録してコンディションログを作成してください。</string>
+    <string name="action_log_first_session">最初のセッションを記録</string>
+    <string name="session_stats_line">%1$dラウンド • %2$d分 • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">AIファイトキャンプコーチプラン、マルチデバイスクラウド同期、無制限のコンボバンク、コンディションPDFレポートのロックを解除します。</string>
+    <string name="pro_pending_notice">Google Playの購入確認待ちです。完了次第、自動的にProが有効になります。</string>
+    <string name="pro_benefit_ai">AIファイトキャンプコーチプラン &amp; コンボジェネレーター</string>
+    <string name="pro_benefit_sync">Googleサインインによるマルチデバイスクラウド同期</string>
+    <string name="pro_benefit_pdf">コーチ向けファイトキャンプコンディションPDFレポート</string>
+    <string name="pro_benefit_unlimited">無制限のカスタムコンボバンク &amp; テンポベルピラミッド</string>
+    <string name="pro_plan_yearly_cta">年額Pro — %1$s / 年 (最得)</string>
+    <string name="pro_plan_monthly_cta">月額 — %1$s</string>
+    <string name="pro_plan_lifetime_cta">買い切り — %1$s</string>
+    <string name="action_restore_purchases">購入を復元</string>
+
+    <string name="debug_pro_preview_title">デバッグ / QA Proプレビュー</string>
+    <string name="debug_pro_preview_subtitle">Pro機能のオフラインテスト用ローカルプレビュー切り替え。</string>
+
+    <string name="settings_title">設定 &amp; 同期</string>
+    <string name="settings_theme_label">表示テーマ</string>
+    <string name="settings_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="settings_glove_tap">どこでもタップグローブリングコントロール</string>
+    <string name="settings_cloud_sync_title">オプションのクラウド同期</string>
+    <string name="cloud_signed_in_as">%1$s としてサインイン中</string>
+    <string name="cloud_signed_out_hint" formatted="false">タイマーとログは100%オフラインで動作します。デバイス間で同期するにはオプションでサインインしてください。</string>
+    <string name="action_google_signin">Googleサインイン</string>
+    <string name="action_sign_out">サインアウト</string>
+    <string name="action_sync_now">今すぐ同期</string>
+    <string name="action_privacy_policy">プライバシーポリシー</string>
+
+    <string name="new_preset_title">新規ラウンドプリセット</string>
+    <string name="field_preset_name">プリセット名</string>
+    <string name="field_rounds_count">ラウンド数: %1$d</string>
+    <string name="field_round_minutes">ラウンド長: %1$d分</string>
+    <string name="field_rest_seconds">インターバル: %1$d秒</string>
+    <string name="field_tempo_bpm">テンポベル: %1$d BPM</string>
+    <string name="field_pyramid_mode">プログレッシブテンポピラミッド (Pro)</string>
+    <string name="action_save_and_load">保存 &amp; コンソールに読み込む</string>
+
+    <string name="new_deck_title">新規コンボデッキ</string>
+    <string name="field_deck_name">デッキ名</string>
+    <string name="action_save_deck">コンボデッキを保存</string>
+
+    <string name="dialog_log_session_title">ファイトキャンプドリルを記録</string>
+    <string name="field_session_title">セッションタイトル</string>
+    <string name="field_session_minutes">時間: %1$d分</string>
+    <string name="field_session_rpe">セッションRPE: %1$d / 10</string>
+    <string name="field_session_notes">スパーリングまたはテクニックのメモ</string>
+    <string name="action_save_log">ログを保存</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">3x3 シャドー</string>
+    <string name="shortcut_3x3_long">3x3 ボクシングタイマーを開始</string>
+    <string name="shortcut_5x3_short">5x3 ムエタイ</string>
+    <string name="shortcut_5x3_long">5x3 ムエタイタイマーを開始</string>
+    <string name="notif_channel_timer_name">CornerBell アクティブラウンド</string>
+    <string name="notif_channel_timer_desc">ロック画面のラウンドタイマーと音声コールアウトコントロール。</string>
+    <string name="widget_description">クイック起動ボクシング &amp; MMAラウンドタイマーおよびキャンプサマリー。</string>
+    <string name="widget_sessions_badge">%1$d件のログ</string>
+    <string name="widget_format_line">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">ベル開始</string>
+</resources>
