@@ -10,12 +10,11 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.sizeIn
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -72,9 +71,7 @@ fun RadialRoundRingCanvas(
 
     Box(
         modifier = modifier
-            .fillMaxWidth()
-            .sizeIn(maxWidth = 290.dp, maxHeight = 290.dp)
-            .aspectRatio(1f)
+            .size(280.dp)
             .testTag("canvas_radial_ring")
             .pointerInput(gloveTapAnywhereEnabled) {
                 detectTapGestures(
@@ -199,10 +196,10 @@ private fun DrawScope.drawRoundTelemetryRings(
 ) {
     val diameter = size.minDimension
     val center = Offset(size.width / 2f, size.height / 2f)
-    val outerRadius = diameter / 2f - 10.dp.toPx()
-    val outerStroke = 14.dp.toPx()
-    val innerRadius = outerRadius - 24.dp.toPx()
-    val innerStroke = 6.dp.toPx()
+    val outerRadius = diameter / 2f - 18.dp.toPx()
+    val outerStroke = 12.dp.toPx()
+    val innerRadius = outerRadius - 22.dp.toPx()
+    val innerStroke = 5.dp.toPx()
 
     val totalRounds = timerState.preset.rounds.coerceAtLeast(1)
     val gapDegrees = if (totalRounds > 1) 6f else 0f

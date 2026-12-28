@@ -2,7 +2,7 @@
 
 **Data de Vigência:** 28 de dezembro de 2026  
 **Editor:** Northfield Software LTD (Maani Singh)  
-**Contato:** `maanindersinghsidhu@gmail.com`  
+**Contato:** `support@northfieldsoftware.co.uk`  
 **Endereço:** 89 Queens Head Road, Birmingham, Reino Unido
 
 ## 1. Arquitetura Offline-First
@@ -17,4 +17,4 @@ O CornerBell executa seu cronômetro de rounds, síntese de sino de bronze, aten
 - `POST_NOTIFICATIONS`: Exibe controles de round na tela de bloqueio (Pausar, Pular, Parar).
 
 ## 4. Exclusão de Dados
-Você pode excluir qualquer registro de camp local, predefinição ou deck no aplicativo a qualquer momento, ou sair da conta e solicitar a exclusão completa dos dados enviando um e-mail para `maanindersinghsidhu@gmail.com`.
+Você pode excluir qualquer registro de camp local, predefinição ou deck no aplicativo a qualquer momento, ou sair da conta e solicitar a exclusão completa dos dados enviando um e-mail para `support@northfieldsoftware.co.uk`.

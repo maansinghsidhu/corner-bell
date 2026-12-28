@@ -2,7 +2,7 @@
 
 **Fecha de vigencia:** 28 de diciembre de 2026  
 **Editor:** Northfield Software LTD (Maani Singh)  
-**Contacto:** `maanindersinghsidhu@gmail.com`  
+**Contacto:** `support@northfieldsoftware.co.uk`  
 **Dirección:** 89 Queens Head Road, Birmingham, Reino Unido
 
 ## 1. Arquitectura Offline-First
@@ -17,4 +17,4 @@ CornerBell ejecuta su temporizador de asaltos, síntesis de campana de bronce, a
 - `POST_NOTIFICATIONS`: Muestra controles de asaltos en la pantalla de bloqueo (Pausar, Saltar, Detener).
 
 ## 4. Eliminación de Datos
-Puedes eliminar cualquier registro local, preajuste o mazo en la aplicación en cualquier momento, o cerrar sesión y solicitar la eliminación completa de tus datos escribiendo a `maanindersinghsidhu@gmail.com`.
+Puedes eliminar cualquier registro local, preajuste o mazo en la aplicación en cualquier momento, o cerrar sesión y solicitar la eliminación completa de tus datos escribiendo a `support@northfieldsoftware.co.uk`.

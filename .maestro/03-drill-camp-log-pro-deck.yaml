@@ -17,6 +17,7 @@ appId: com.northfield.cornerbell
     element:
       id: "tag_input_session_notes"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_input_session_notes"
 - inputText: "Sharp left hook to body"
@@ -25,6 +26,7 @@ appId: com.northfield.cornerbell
     element:
       id: "tag_btn_confirm_log_session"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_btn_confirm_log_session"
 - assertVisible: "Heavy Bag Pyramid"
@@ -34,6 +36,7 @@ appId: com.northfield.cornerbell
     element:
       id: "tag_switch_debug_pro"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_switch_debug_pro"
 - back
@@ -44,6 +47,7 @@ appId: com.northfield.cornerbell
     element:
       id: "tag_input_ai_prompt"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_input_ai_prompt"
 - inputText: "Southpaw pressure angles"
@@ -52,14 +56,24 @@ appId: com.northfield.cornerbell
     element:
       id: "tag_btn_generate_ai_plan"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_btn_generate_ai_plan"
-- assertVisible:
-    id: "tag_ai_plan_result"
+- scrollUntilVisible:
+    element:
+      id: "tag_ai_plan_result"
+    direction: DOWN
+    timeout: 30000
+    centerElement: true
+- extendedWaitUntil:
+    visible:
+      id: "tag_ai_plan_result"
+    timeout: 25000
 - scrollUntilVisible:
     element:
       id: "tag_btn_apply_ai_plan"
     direction: DOWN
+    centerElement: true
 - tapOn:
     id: "tag_btn_apply_ai_plan"
 - assertVisible:

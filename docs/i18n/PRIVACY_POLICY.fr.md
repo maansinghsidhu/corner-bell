@@ -2,7 +2,7 @@
 
 **Date d'entrée en vigueur :** 28 décembre 2026  
 **Éditeur :** Northfield Software LTD (Maani Singh)  
-**Contact :** `maanindersinghsidhu@gmail.com`  
+**Contact :** `support@northfieldsoftware.co.uk`  
 **Adresse :** 89 Queens Head Road, Birmingham, Royaume-Uni
 
 ## 1. Architecture Hors Ligne (Offline-First)
@@ -17,4 +17,4 @@ CornerBell exécute son chronomètre de rounds, sa synthèse de cloche en bronze
 - `POST_NOTIFICATIONS` : Affiche les commandes de round sur l'écran de verrouillage (Pause, Passer, Arrêter).
 
 ## 4. Suppression des Données
-Vous pouvez supprimer n'importe quel journal local, préréglage ou deck directement dans l'application à tout moment, ou vous déconnecter et demander la suppression complète de vos données en écrivant à `maanindersinghsidhu@gmail.com`.
+Vous pouvez supprimer n'importe quel journal local, préréglage ou deck directement dans l'application à tout moment, ou vous déconnecter et demander la suppression complète de vos données en écrivant à `support@northfieldsoftware.co.uk`.

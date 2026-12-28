@@ -18,4 +18,4 @@
 
 ## गोपनीयता और लाइसेंस
 - शून्य विज्ञापन, शून्य तृतीय-पक्ष विज्ञापन ट्रैकर, 100% ऑफ़लाइन कोर टाइमर।
-- Apache-2.0 के तहत लाइसेंस प्राप्त — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Apache-2.0 के तहत लाइसेंस प्राप्त — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

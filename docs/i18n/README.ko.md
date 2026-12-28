@@ -18,4 +18,4 @@
 
 ## 개인정보 보호 및 라이선스
 - 광고 없음, 서드파티 광고 트래커 없음, 100% 오프라인 코어 타이머.
-- Apache-2.0 라이선스 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Apache-2.0 라이선스 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

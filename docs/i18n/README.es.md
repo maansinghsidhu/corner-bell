@@ -18,4 +18,4 @@
 
 ## Privacidad y Licencia
 - Cero anuncios, cero rastreadores de publicidad, temporizador central 100% offline.
-- Licenciado bajo Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Licenciado bajo Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

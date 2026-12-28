@@ -2,7 +2,7 @@
 
 **Datum des Inkrafttretens:** 28. Dezember 2026  
 **Herausgeber:** Northfield Software LTD (Maani Singh)  
-**Kontakt:** `maanindersinghsidhu@gmail.com`  
+**Kontakt:** `support@northfieldsoftware.co.uk`  
 **Adresse:** 89 Queens Head Road, Birmingham, Vereinigtes Königreich
 
 ## 1. Offline-First-Architektur
@@ -17,4 +17,4 @@ CornerBell führt seinen Rundentimer, die Messingglocken-Synthese, das AudioFocu
 - `POST_NOTIFICATIONS`: Zeigt Sperrbildschirm-Rundensteuerungen an (Pause, Überspringen, Stopp).
 
 ## 4. Datenlöschung
-Sie können jedes lokale Campprotokoll, jede Vorlage oder jedes Kombodeck jederzeit in der App löschen oder sich abmelden und die vollständige Löschung der Kontodaten per E-Mail an `maanindersinghsidhu@gmail.com` anfordern.
+Sie können jedes lokale Campprotokoll, jede Vorlage oder jedes Kombodeck jederzeit in der App löschen oder sich abmelden und die vollständige Löschung der Kontodaten per E-Mail an `support@northfieldsoftware.co.uk` anfordern.

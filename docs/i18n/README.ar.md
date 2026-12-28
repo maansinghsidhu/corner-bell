@@ -18,4 +18,4 @@
 
 ## الخصوصية والترخيص
 - بدون إعلانات، بدون تعقبات إعلانية لجهات خارجية، مؤقت أساسي يعمل بدون إنترنت بنسبة 100%.
-- مرخص بموجب Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- مرخص بموجب Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

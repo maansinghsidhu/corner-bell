@@ -18,4 +18,4 @@
 
 ## Privacy & License
 - Zero ads, zero third-party ad trackers, 100% offline core timer.
-- Licensed under Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Licensed under Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

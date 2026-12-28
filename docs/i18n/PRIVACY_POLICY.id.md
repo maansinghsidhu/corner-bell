@@ -2,7 +2,7 @@
 
 **Tanggal Efektif:** 28 Desember 2026  
 **Penerbit:** Northfield Software LTD (Maani Singh)  
-**Kontak:** `maanindersinghsidhu@gmail.com`  
+**Kontak:** `support@northfieldsoftware.co.uk`  
 **Alamat:** 89 Queens Head Road, Birmingham, United Kingdom
 
 ## 1. Arsitektur Offline-First
@@ -17,4 +17,4 @@ CornerBell menjalankan timer round, sintesis bel kuningan, peredupan AudioFocus,
 - `POST_NOTIFICATIONS`: Menampilkan kontrol round layar kunci (Jeda, Lewati, Berhenti).
 
 ## 4. Penghapusan Data
- Anda dapat menghapus catatan kamp lokal, preset kustom, atau dek kombo di dalam aplikasi kapan saja, atau keluar dan meminta penghapusan data akun lengkap dengan mengirim email ke `maanindersinghsidhu@gmail.com`.
+ Anda dapat menghapus catatan kamp lokal, preset kustom, atau dek kombo di dalam aplikasi kapan saja, atau keluar dan meminta penghapusan data akun lengkap dengan mengirim email ke `support@northfieldsoftware.co.uk`.

@@ -18,4 +18,4 @@
 
 ## Confidentialité et Licence
 - Zéro publicité, zéro traqueur publicitaire tiers, chronomètre 100% hors ligne.
-- Sous licence Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Sous licence Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

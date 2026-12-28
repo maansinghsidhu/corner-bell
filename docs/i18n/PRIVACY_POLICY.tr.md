@@ -2,7 +2,7 @@
 
 **Yürürlük Tarihi:** 28 Aralık 2026  
 **Yayıncı:** Northfield Software LTD (Maani Singh)  
-**İletişim:** `maanindersinghsidhu@gmail.com`  
+**İletişim:** `support@northfieldsoftware.co.uk`  
 **Adres:** 89 Queens Head Road, Birmingham, Birleşik Krallık
 
 ## 1. Çevrimdışı Öncelikli Mimari
@@ -17,4 +17,4 @@ CornerBell, raund zamanlayıcısını, pirinç zil sentezini, AudioFocus kısmas
 - `POST_NOTIFICATIONS`: Kilit ekranı raund kontrollerini görüntüler (Duraklat, Atla, Durdur).
 
 ## 4. Veri Silme
-Uygulama içinde herhangi bir yerel kamp günlüğünü, özel şablonu veya kombo destesini istendiğinde silebilir ya da oturumu kapatarak `maanindersinghsidhu@gmail.com` adresine e-posta göndererek tam hesap verisi silme talebinde bulunabilirsiniz.
+Uygulama içinde herhangi bir yerel kamp günlüğünü, özel şablonu veya kombo destesini istendiğinde silebilir ya da oturumu kapatarak `support@northfieldsoftware.co.uk` adresine e-posta göndererek tam hesap verisi silme talebinde bulunabilirsiniz.

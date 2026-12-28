@@ -18,4 +18,4 @@ O **CornerBell** (`com.northfield.cornerbell`) é um console de intervalos Andro
 
 ## Privacidade e Licença
 - Zero anúncios, zero rastreadores de anúncios de terceiros, cronômetro principal 100% offline.
-- Licenciado sob Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Licenciado sob Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

@@ -18,4 +18,4 @@
 
 ## Gizlilik & Lisans
 - Reklam yok, üçüncü taraf reklam izleyicisi yok, %100 çevrimdışı ana zamanlayıcı.
-- Apache-2.0 altında lisanslanmıştır — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Apache-2.0 altında lisanslanmıştır — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

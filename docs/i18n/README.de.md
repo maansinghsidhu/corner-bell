@@ -18,4 +18,4 @@
 
 ## Datenschutz & Lizenz
 - Null Werbung, null Werbe-Tracker von Drittanbietern, 100 % Offline-Kern-Timer.
-- Lizenziert unter Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Lizenziert unter Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

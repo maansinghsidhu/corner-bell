@@ -2,7 +2,7 @@
 
 **Data di entrata in vigore:** 28 dicembre 2026  
 **Editore:** Northfield Software LTD (Maani Singh)  
-**Contatto:** `maanindersinghsidhu@gmail.com`  
+**Contatto:** `support@northfieldsoftware.co.uk`  
 **Indirizzo:** 89 Queens Head Road, Birmingham, Regno Unito
 
 ## 1. Architettura Offline-First
@@ -17,4 +17,4 @@ CornerBell esegue il timer dei round, la sintesi della campanella in ottone, l'a
 - `POST_NOTIFICATIONS`: Mostra i controlli dei round sulla schermata di blocco (Pausa, Salta, Ferma).
 
 ## 4. Cancellazione dei dati
-Puoi eliminare qualsiasi log camp locale, preset personalizzato o mazzo di combo nell'app in qualsiasi momento, oppure disconnetterti e richiedere la cancellazione completa dei dati dell'account inviando un'e-mail a `maanindersinghsidhu@gmail.com`.
+Puoi eliminare qualsiasi log camp locale, preset personalizzato o mazzo di combo nell'app in qualsiasi momento, oppure disconnetterti e richiedere la cancellazione completa dei dati dell'account inviando un'e-mail a `support@northfieldsoftware.co.uk`.

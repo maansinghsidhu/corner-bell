@@ -18,4 +18,4 @@
 
 ## Privacy & Licenza
 - Zero pubblicità, zero tracker pubblicitari di terze parti, timer principale al 100% offline.
-- Concesso in licenza sotto Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Concesso in licenza sotto Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

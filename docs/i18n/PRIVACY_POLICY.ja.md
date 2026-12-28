@@ -2,7 +2,7 @@
 
 **発効日：** 2026年12月28日  
 **パブリッシャー：** Northfield Software LTD (Maani Singh)  
-**連絡先：** `maanindersinghsidhu@gmail.com`  
+**連絡先：** `support@northfieldsoftware.co.uk`  
 **住所：** 89 Queens Head Road, Birmingham, United Kingdom
 
 ## 1. オフラインファーストアーキテクチャ
@@ -17,4 +17,4 @@ CornerBellは、ラウンドタイマー、ブラスベル合成、オーディ�
 - `POST_NOTIFICATIONS`：ロック画面のラウンドコントロール（一時停止、スキップ、停止）を表示します。
 
 ## 4. データの削除
-アプリ内でいつでもローカルのキャンプログ、カスタムプリセット、またはコンボデッキを削除するか、サインアウトして `maanindersinghsidhu@gmail.com` にメールを送信することで、アカウントデータの完全削除をリクエストできます。
+アプリ内でいつでもローカルのキャンプログ、カスタムプリセット、またはコンボデッキを削除するか、サインアウトして `support@northfieldsoftware.co.uk` にメールを送信することで、アカウントデータの完全削除をリクエストできます。
