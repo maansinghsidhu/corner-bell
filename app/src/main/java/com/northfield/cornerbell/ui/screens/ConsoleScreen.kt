@@ -268,7 +268,13 @@ fun ConsoleScreen(
             FilterChip(
                 selected = prefs.tempoBellEnabled,
                 onClick = { viewModel.setTempoBellEnabled(!prefs.tempoBellEnabled) },
-                leadingIcon = { Icon(Icons.Rounded.NotificationsActive, contentDescription = null, modifier = Modifier.size(16.dp)) },
+                leadingIcon = {
+                    Icon(
+                        Icons.Rounded.NotificationsActive,
+                        contentDescription = null,
+                        modifier = Modifier.size(16.dp),
+                    )
+                },
                 label = {
                     Text(
                         stringResource(

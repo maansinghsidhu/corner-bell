@@ -192,7 +192,9 @@ class CombatSoundEngine(context: Context) {
                 0.28 * sin(2 * PI * 1318.5 * t) +
                 0.18 * sin(2 * PI * 1760.0 * t) +
                 0.09 * sin(2 * PI * 2637.0 * t)
-            samples[i] = (signal * env * Short.MAX_VALUE * 0.88).toInt().coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt()).toShort()
+            samples[i] = (signal * env * Short.MAX_VALUE * 0.88).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+                .toShort()
         }
         return encodePcm16MonoWav(samples, sampleRate)
     }
@@ -213,7 +215,9 @@ class CombatSoundEngine(context: Context) {
                     acc += env * (0.65 * sin(2 * PI * 1420.0 * dt) + 0.35 * sin(2 * PI * 2180.0 * dt))
                 }
             }
-            samples[i] = (acc * Short.MAX_VALUE * 0.85).toInt().coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt()).toShort()
+            samples[i] = (acc * Short.MAX_VALUE * 0.85).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+                .toShort()
         }
         return encodePcm16MonoWav(samples, sampleRate)
     }
@@ -227,7 +231,9 @@ class CombatSoundEngine(context: Context) {
             val t = i.toDouble() / sampleRate
             val env = exp(-65.0 * t)
             val signal = 0.65 * sin(2 * PI * 1568.0 * t) + 0.35 * sin(2 * PI * 2350.0 * t)
-            samples[i] = (signal * env * Short.MAX_VALUE * 0.8).toInt().coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt()).toShort()
+            samples[i] = (signal * env * Short.MAX_VALUE * 0.8).toInt()
+                .coerceIn(Short.MIN_VALUE.toInt(), Short.MAX_VALUE.toInt())
+                .toShort()
         }
         return encodePcm16MonoWav(samples, sampleRate)
     }

@@ -194,7 +194,7 @@ class PlayBillingManager(context: Context) : PurchasesUpdatedListener {
                 val fetched = queryResult.productDetailsList
                 val updatedMap = productDetailsMap.toMutableMap()
                 val updatedPrices = _state.value.pricesByProductId.toMutableMap()
-                for (details in fetched) {
+                for (details in fetched.orEmpty()) {
                     updatedMap[details.productId] = details
                     val formatted = if (details.productType == BillingClient.ProductType.SUBS) {
                         details.subscriptionOfferDetails

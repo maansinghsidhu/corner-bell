@@ -80,8 +80,9 @@ class CampPdfExporter(private val context: Context) {
                 y += 24f
                 canvas.drawText("Sessions Logged: ${sessions.size}   |   Total Rounds: $totalRounds", 36f, y, bodyText)
                 y += 18f
+                val avgRpeFmt = String.format(Locale.US, "%.1f", avgRpe)
                 canvas.drawText(
-                    "Work Volume: $totalMinutes min   |   Avg RPE: ${String.format(Locale.US, "%.1f", avgRpe)}/10   |   Combos: $totalCombos",
+                    "Work Volume: $totalMinutes min   |   Avg RPE: $avgRpeFmt/10   |   Combos: $totalCombos",
                     36f,
                     y,
                     bodyText,

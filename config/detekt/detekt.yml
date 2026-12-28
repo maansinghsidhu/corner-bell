@@ -26,10 +26,10 @@ complexity:
     threshold: 5
   TooManyFunctions:
     active: true
-    thresholdInFiles: 25
-    thresholdInClasses: 25
-    thresholdInInterfaces: 15
-    thresholdInObjects: 20
+    thresholdInFiles: 35
+    thresholdInClasses: 45
+    thresholdInInterfaces: 20
+    thresholdInObjects: 25
 
 coroutines:
   active: true

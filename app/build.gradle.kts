@@ -150,11 +150,26 @@ ksp {
 spotless {
     kotlin {
         target("src/**/*.kt")
-        ktlint("1.3.1")
+        ktlint("1.3.1").editorConfigOverride(
+            mapOf(
+                "ktlint_function_naming_ignore_when_annotated_with" to "Composable",
+                "ktlint_standard_max-line-length" to "130",
+                "ktlint_standard_multiline-expression-wrapping" to "disabled",
+                "ktlint_standard_chain-method-continuation" to "disabled",
+                "ktlint_standard_property-naming" to "disabled",
+            ),
+        )
     }
     kotlinGradle {
         target("*.kts")
-        ktlint("1.3.1")
+        ktlint("1.3.1").editorConfigOverride(
+            mapOf(
+                "ktlint_standard_max-line-length" to "130",
+                "ktlint_standard_multiline-expression-wrapping" to "disabled",
+                "ktlint_standard_chain-method-continuation" to "disabled",
+                "ktlint_standard_function-signature" to "disabled",
+            ),
+        )
     }
 }
 

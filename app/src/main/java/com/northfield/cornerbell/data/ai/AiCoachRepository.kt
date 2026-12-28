@@ -80,7 +80,10 @@ class AiCoachRepository(context: Context) {
             appendLine("  \"strikeWeights\": {\"jab\": 9, \"cross\": 8, \"lead_hook\": 6, \"slip\": 6},")
             appendLine("  \"drillCues\": [\"cue 1\", \"cue 2\", \"cue 3\"]")
             appendLine("}")
-            appendLine("Allowed strikeWeights keys: jab, cross, lead_hook, rear_hook, lead_upper, rear_upper, body_hook, teep, low_kick, switch_kick, knee, elbow, slip, roll, check, pivot, sprawl.")
+            appendLine(
+                "Allowed strikeWeights keys: jab, cross, lead_hook, rear_hook, lead_upper, " +
+                    "rear_upper, body_hook, teep, low_kick, switch_kick, knee, elbow, slip, roll, check, pivot, sprawl.",
+            )
             appendLine("Discipline: ${discipline.name}, Stance: ${stance.name}, Fighter Notes: $notes")
         }
 
@@ -151,16 +154,7 @@ class AiCoachRepository(context: Context) {
         val now = System.currentTimeMillis()
         val lower = notes.lowercase()
         val isPressure = "pressure" in lower || "bag" in lower || "conditioning" in lower
-        val isClinch = "clinch" in lower || "knee" in lower || "elbow" in lower || discipline == Discipline.MUAY_THAI
-        val isGrapple = "sprawl" in lower || "takedown" in lower || discipline == Discipline.MMA
-
-        val title = when {
-            isClinch -> "${stance.name.lowercase().replaceFirstChar { it.uppercase() }} Clinch & 8-Limbs"
-            isGrapple -> "Anti-Wrestling Counter & Sprawl"
-            isPressure -> "High-Pace Pyramid Pressure Camp"
-            else -> "${stance.name.lowercase().replaceFirstChar { it.uppercase() }} Counter-Angle Camp"
-        }
-
+        val title = resolveFallbackTitle(lower, discipline, stance, isPressure)
         val rounds = if (isPressure) 6 else 5
         val roundSeconds = if (discipline == Discipline.MMA) 300 else 180
         val tempoBpm = if (isPressure) 36 else 28
@@ -193,26 +187,44 @@ class AiCoachRepository(context: Context) {
             isProOnly = false,
             updatedAtEpochMs = now,
         )
-
+        val stanceCue = if (stance == Stance.SOUTHPAW) {
+            "Keep lead foot outside orthodox toe line and counter with 2-3B"
+        } else {
+            "Double the jab to draw the guard before ripping low kick or body hook"
+        }
         val cues = listOf(
             "Focus: $notes",
             "Anchor tempo bell at $tempoBpm BPM pyramid across $rounds rounds",
-            if (stance == Stance.SOUTHPAW) {
-                "Keep lead foot outside orthodox toe line and counter with 2-3B"
-            } else {
-                "Double the jab to draw the guard before ripping low kick or body hook"
-            },
+            stanceCue,
         )
-
+        val discLabel = discipline.name.lowercase().replace('_', ' ')
         return AiCoachPlan(
             title = title,
             stanceFocus = stance,
-            coachSummary = "Tailored ${discipline.name.lowercase().replace('_', ' ')} progression built for $stance stance with pyramid tempo peaks.",
+            coachSummary = "Tailored $discLabel progression built for $stance stance with pyramid tempo peaks.",
             preset = preset,
             comboDeck = deck,
             drillCues = cues,
             isLiveAi = false,
         )
+    }
+
+    private fun resolveFallbackTitle(
+        lowerNotes: String,
+        discipline: Discipline,
+        stance: Stance,
+        isPressure: Boolean,
+    ): String {
+        val stanceLabel = stance.name.lowercase().replaceFirstChar { it.uppercase() }
+        val isClinch = "clinch" in lowerNotes || "knee" in lowerNotes ||
+            "elbow" in lowerNotes || discipline == Discipline.MUAY_THAI
+        val isGrapple = "sprawl" in lowerNotes || "takedown" in lowerNotes || discipline == Discipline.MMA
+        return when {
+            isClinch -> "$stanceLabel Clinch & 8-Limbs"
+            isGrapple -> "Anti-Wrestling Counter & Sprawl"
+            isPressure -> "High-Pace Pyramid Pressure Camp"
+            else -> "$stanceLabel Counter-Angle Camp"
+        }
     }
 
     private fun defaultWeightsFor(discipline: Discipline, stance: Stance): Map<String, Int> = when (discipline) {

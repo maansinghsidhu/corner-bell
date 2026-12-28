@@ -15,7 +15,14 @@ data class GeneratedCombo(
 object MarkovComboGenerator {
     private val offenseTransitions: Map<String, Map<String, Double>> = mapOf(
         "jab" to mapOf("cross" to 3.4, "lead_hook" to 2.2, "jab" to 1.8, "low_kick" to 2.0, "teep" to 1.5, "slip" to 1.6),
-        "cross" to mapOf("lead_hook" to 3.2, "low_kick" to 2.5, "lead_upper" to 1.9, "roll" to 2.0, "pivot" to 1.5, "knee" to 1.4),
+        "cross" to mapOf(
+            "lead_hook" to 3.2,
+            "low_kick" to 2.5,
+            "lead_upper" to 1.9,
+            "roll" to 2.0,
+            "pivot" to 1.5,
+            "knee" to 1.4,
+        ),
         "lead_hook" to mapOf("cross" to 3.0, "rear_upper" to 2.0, "low_kick" to 2.4, "roll" to 2.1, "body_hook" to 1.5),
         "rear_hook" to mapOf("lead_hook" to 2.6, "switch_kick" to 2.0, "slip" to 1.8, "elbow" to 1.5),
         "lead_upper" to mapOf("cross" to 2.8, "rear_hook" to 2.2, "lead_hook" to 1.8, "pivot" to 1.4),

@@ -38,7 +38,10 @@ class CornerBellService : Service() {
         }
 
         val notification = buildNotification()
-        if (intent?.action == ACTION_START_OR_UPDATE || intent?.action == ACTION_TOGGLE_PAUSE || intent?.action == ACTION_SKIP_PHASE) {
+        val isFgAction = intent?.action == ACTION_START_OR_UPDATE ||
+            intent?.action == ACTION_TOGGLE_PAUSE ||
+            intent?.action == ACTION_SKIP_PHASE
+        if (isFgAction) {
             val fgType = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
                 ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK
             } else {

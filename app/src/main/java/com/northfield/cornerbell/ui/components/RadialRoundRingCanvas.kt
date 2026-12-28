@@ -26,6 +26,7 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.pointer.pointerInput
@@ -62,30 +63,13 @@ fun RadialRoundRingCanvas(
     val surfaceTrack = MaterialTheme.colorScheme.surfaceContainerHighest
     val onSurface = MaterialTheme.colorScheme.onSurface
     val onSurfaceVariant = MaterialTheme.colorScheme.onSurfaceVariant
-    val phaseAccent = when (timerState.phase) {
-        TimerPhase.PREP -> Color(0xFF94A3B8)
-        TimerPhase.ROUND -> RingsideCrimson
-        TimerPhase.WARNING_10S -> CornerGold
-        TimerPhase.REST -> MaterialTheme.colorScheme.tertiary
-        TimerPhase.COMPLETED -> CornerGold
-        TimerPhase.IDLE -> MaterialTheme.colorScheme.primary
-    }
-    val tempoAccent = if (tempoBellEnabled && timerState.effectiveTempoBpm > 0) {
-        CornerGold
-    } else {
-        surfaceTrack
-    }
+    val phaseAccent = phaseAccentColor(timerState.phase)
+    val showTempo = tempoBellEnabled && timerState.effectiveTempoBpm > 0
+    val tempoAccent = if (showTempo) CornerGold else surfaceTrack
 
     val secs = timerState.remainingSecondsCeil
     val timeText = String.format(Locale.US, "%02d:%02d", secs / 60, secs % 60)
-    val phaseLabel = when (timerState.phase) {
-        TimerPhase.IDLE -> stringResource(R.string.phase_ready)
-        TimerPhase.PREP -> stringResource(R.string.phase_prep)
-        TimerPhase.ROUND -> stringResource(R.string.phase_round_num, timerState.currentRound, timerState.preset.rounds)
-        TimerPhase.WARNING_10S -> stringResource(R.string.phase_warning_10s)
-        TimerPhase.REST -> stringResource(R.string.phase_rest)
-        TimerPhase.COMPLETED -> stringResource(R.string.phase_completed)
-    }
+    val phaseLabel = resolvePhaseLabel(timerState)
 
     Box(
         modifier = modifier
@@ -110,104 +94,14 @@ fun RadialRoundRingCanvas(
         contentAlignment = Alignment.Center,
     ) {
         Canvas(modifier = Modifier.fillMaxSize().padding(10.dp)) {
-            val diameter = size.minDimension
-            val center = Offset(size.width / 2f, size.height / 2f)
-            val outerRadius = diameter / 2f - 10.dp.toPx()
-            val outerStroke = 14.dp.toPx()
-            val innerRadius = outerRadius - 24.dp.toPx()
-            val innerStroke = 6.dp.toPx()
-
-            // Outer segmented round indicators
-            val totalRounds = timerState.preset.rounds.coerceAtLeast(1)
-            val gapDegrees = if (totalRounds > 1) 6f else 0f
-            val segmentSweep = (360f - (gapDegrees * totalRounds)) / totalRounds
-            val segDiameter = outerRadius * 2f + 16.dp.toPx()
-            val segTopLeft = Offset(center.x - segDiameter / 2f, center.y - segDiameter / 2f)
-            for (idx in 1..totalRounds) {
-                val startAngle = -90f + (idx - 1) * (segmentSweep + gapDegrees)
-                val segColor = when {
-                    timerState.phase == TimerPhase.COMPLETED -> CornerGold
-                    idx < timerState.currentRound -> CornerGold
-                    idx == timerState.currentRound && timerState.phase != TimerPhase.IDLE -> phaseAccent
-                    else -> surfaceTrack
-                }
-                drawArc(
-                    color = segColor,
-                    startAngle = startAngle,
-                    sweepAngle = segmentSweep,
-                    useCenter = false,
-                    topLeft = segTopLeft,
-                    size = Size(segDiameter, segDiameter),
-                    style = Stroke(width = 4.dp.toPx(), cap = StrokeCap.Round),
-                )
-            }
-
-            // Main phase countdown ring track
-            val mainTopLeft = Offset(center.x - outerRadius, center.y - outerRadius)
-            val mainSize = Size(outerRadius * 2f, outerRadius * 2f)
-            drawArc(
-                color = surfaceTrack,
-                startAngle = 0f,
-                sweepAngle = 360f,
-                useCenter = false,
-                topLeft = mainTopLeft,
-                size = mainSize,
-                style = Stroke(width = outerStroke),
+            drawRoundTelemetryRings(
+                timerState = timerState,
+                surfaceTrack = surfaceTrack,
+                phaseAccent = phaseAccent,
+                onSurface = onSurface,
+                tempoAccent = tempoAccent,
+                showTempo = showTempo,
             )
-
-            // Active countdown progress sweep
-            val remainingSweep = (1f - timerState.progressFraction).coerceIn(0f, 1f) * 360f
-            drawArc(
-                color = phaseAccent,
-                startAngle = -90f,
-                sweepAngle = remainingSweep,
-                useCenter = false,
-                topLeft = mainTopLeft,
-                size = mainSize,
-                style = Stroke(width = outerStroke, cap = StrokeCap.Round),
-            )
-
-            // Lead dial dot
-            val leadAngleRad = Math.toRadians((-90f + remainingSweep).toDouble())
-            val dotPos = Offset(
-                x = center.x + (outerRadius * cos(leadAngleRad)).toFloat(),
-                y = center.y + (outerRadius * sin(leadAngleRad)).toFloat(),
-            )
-            drawCircle(
-                color = onSurface,
-                radius = 5.dp.toPx(),
-                center = dotPos,
-            )
-
-            // Inner pulse-synced tempo-bell arc
-            val innerTopLeft = Offset(center.x - innerRadius, center.y - innerRadius)
-            val innerSize = Size(innerRadius * 2f, innerRadius * 2f)
-            drawArc(
-                color = surfaceTrack.copy(alpha = 0.55f),
-                startAngle = 0f,
-                sweepAngle = 360f,
-                useCenter = false,
-                topLeft = innerTopLeft,
-                size = innerSize,
-                style = Stroke(width = innerStroke),
-            )
-
-            if (tempoBellEnabled && timerState.effectiveTempoBpm > 0) {
-                val pulseSweep = if (TimerEngineState.isWorkPhase(timerState.phase)) {
-                    timerState.tempoPulseProgress * 360f
-                } else {
-                    45f
-                }
-                drawArc(
-                    color = tempoAccent,
-                    startAngle = -90f,
-                    sweepAngle = pulseSweep,
-                    useCenter = false,
-                    topLeft = innerTopLeft,
-                    size = innerSize,
-                    style = Stroke(width = innerStroke, cap = StrokeCap.Round),
-                )
-            }
         }
 
         Column(
@@ -272,5 +166,124 @@ fun RadialRoundRingCanvas(
                 )
             }
         }
+    }
+}
+
+@Composable
+private fun phaseAccentColor(phase: TimerPhase): Color = when (phase) {
+    TimerPhase.PREP -> Color(0xFF94A3B8)
+    TimerPhase.ROUND -> RingsideCrimson
+    TimerPhase.WARNING_10S -> CornerGold
+    TimerPhase.REST -> MaterialTheme.colorScheme.tertiary
+    TimerPhase.COMPLETED -> CornerGold
+    TimerPhase.IDLE -> MaterialTheme.colorScheme.primary
+}
+
+@Composable
+private fun resolvePhaseLabel(timerState: TimerEngineState): String = when (timerState.phase) {
+    TimerPhase.IDLE -> stringResource(R.string.phase_ready)
+    TimerPhase.PREP -> stringResource(R.string.phase_prep)
+    TimerPhase.ROUND -> stringResource(R.string.phase_round_num, timerState.currentRound, timerState.preset.rounds)
+    TimerPhase.WARNING_10S -> stringResource(R.string.phase_warning_10s)
+    TimerPhase.REST -> stringResource(R.string.phase_rest)
+    TimerPhase.COMPLETED -> stringResource(R.string.phase_completed)
+}
+
+private fun DrawScope.drawRoundTelemetryRings(
+    timerState: TimerEngineState,
+    surfaceTrack: Color,
+    phaseAccent: Color,
+    onSurface: Color,
+    tempoAccent: Color,
+    showTempo: Boolean,
+) {
+    val diameter = size.minDimension
+    val center = Offset(size.width / 2f, size.height / 2f)
+    val outerRadius = diameter / 2f - 10.dp.toPx()
+    val outerStroke = 14.dp.toPx()
+    val innerRadius = outerRadius - 24.dp.toPx()
+    val innerStroke = 6.dp.toPx()
+
+    val totalRounds = timerState.preset.rounds.coerceAtLeast(1)
+    val gapDegrees = if (totalRounds > 1) 6f else 0f
+    val segmentSweep = (360f - (gapDegrees * totalRounds)) / totalRounds
+    val segDiameter = outerRadius * 2f + 16.dp.toPx()
+    val segTopLeft = Offset(center.x - segDiameter / 2f, center.y - segDiameter / 2f)
+    for (idx in 1..totalRounds) {
+        val startAngle = -90f + (idx - 1) * (segmentSweep + gapDegrees)
+        val segColor = when {
+            timerState.phase == TimerPhase.COMPLETED -> CornerGold
+            idx < timerState.currentRound -> CornerGold
+            idx == timerState.currentRound && timerState.phase != TimerPhase.IDLE -> phaseAccent
+            else -> surfaceTrack
+        }
+        drawArc(
+            color = segColor,
+            startAngle = startAngle,
+            sweepAngle = segmentSweep,
+            useCenter = false,
+            topLeft = segTopLeft,
+            size = Size(segDiameter, segDiameter),
+            style = Stroke(width = 4.dp.toPx(), cap = StrokeCap.Round),
+        )
+    }
+
+    val mainTopLeft = Offset(center.x - outerRadius, center.y - outerRadius)
+    val mainSize = Size(outerRadius * 2f, outerRadius * 2f)
+    drawArc(
+        color = surfaceTrack,
+        startAngle = 0f,
+        sweepAngle = 360f,
+        useCenter = false,
+        topLeft = mainTopLeft,
+        size = mainSize,
+        style = Stroke(width = outerStroke),
+    )
+
+    val remainingSweep = (1f - timerState.progressFraction).coerceIn(0f, 1f) * 360f
+    drawArc(
+        color = phaseAccent,
+        startAngle = -90f,
+        sweepAngle = remainingSweep,
+        useCenter = false,
+        topLeft = mainTopLeft,
+        size = mainSize,
+        style = Stroke(width = outerStroke, cap = StrokeCap.Round),
+    )
+
+    val leadAngleRad = Math.toRadians((-90f + remainingSweep).toDouble())
+    val dotPos = Offset(
+        x = center.x + (outerRadius * cos(leadAngleRad)).toFloat(),
+        y = center.y + (outerRadius * sin(leadAngleRad)).toFloat(),
+    )
+    drawCircle(color = onSurface, radius = 5.dp.toPx(), center = dotPos)
+
+    val innerTopLeft = Offset(center.x - innerRadius, center.y - innerRadius)
+    val innerSize = Size(innerRadius * 2f, innerRadius * 2f)
+    drawArc(
+        color = surfaceTrack.copy(alpha = 0.55f),
+        startAngle = 0f,
+        sweepAngle = 360f,
+        useCenter = false,
+        topLeft = innerTopLeft,
+        size = innerSize,
+        style = Stroke(width = innerStroke),
+    )
+
+    if (showTempo) {
+        val pulseSweep = if (TimerEngineState.isWorkPhase(timerState.phase)) {
+            timerState.tempoPulseProgress * 360f
+        } else {
+            45f
+        }
+        drawArc(
+            color = tempoAccent,
+            startAngle = -90f,
+            sweepAngle = pulseSweep,
+            useCenter = false,
+            topLeft = innerTopLeft,
+            size = innerSize,
+            style = Stroke(width = innerStroke, cap = StrokeCap.Round),
+        )
     }
 }

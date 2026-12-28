@@ -373,7 +373,9 @@ fun SettingsSheet(
 
             OutlinedButton(
                 onClick = {
-                    val uri = Uri.parse("https://maansinghsidhu.github.io/northfield-software-ltd/privacy-policy.html#corner-bell")
+                    val policyUrl = "https://maansinghsidhu.github.io/northfield-software-ltd/" +
+                        "privacy-policy.html#corner-bell"
+                    val uri = Uri.parse(policyUrl)
                     runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, uri)) }
                 },
                 modifier = Modifier

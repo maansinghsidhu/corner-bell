@@ -39,7 +39,10 @@ object CsvAndImportSanitizer {
 
     fun exportSessionsCsv(sessions: List<CampSession>): String {
         val sb = StringBuilder()
-        sb.appendLine("id,timestamp_utc,preset_name,discipline,rounds_completed,work_seconds,tempo_bpm,rpe,combos_called,source,notes")
+        sb.appendLine(
+            "id,timestamp_utc,preset_name,discipline,rounds_completed," +
+                "work_seconds,tempo_bpm,rpe,combos_called,source,notes",
+        )
         for (session in sessions) {
             val ts = isoFormatter.format(Instant.ofEpochMilli(session.timestampEpochMs))
             val row = listOf(
