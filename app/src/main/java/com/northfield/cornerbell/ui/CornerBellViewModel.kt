@@ -6,6 +6,7 @@ import android.content.Intent
 import android.graphics.Bitmap
 import androidx.core.content.FileProvider
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
 import com.northfield.cornerbell.CornerBellApplication
 import com.northfield.cornerbell.data.billing.BillingEntitlementState
@@ -48,6 +49,7 @@ enum class ConsoleTab {
 
 class CornerBellViewModel @JvmOverloads constructor(
     application: Application,
+    private val savedStateHandle: SavedStateHandle = SavedStateHandle(),
 ) : AndroidViewModel(application) {
 
     private val app = application as CornerBellApplication
@@ -95,7 +97,11 @@ class CornerBellViewModel @JvmOverloads constructor(
             initialValue = emptyList(),
         )
 
-    private val _selectedTab = MutableStateFlow(ConsoleTab.CONSOLE)
+    private val _selectedTab = MutableStateFlow(
+        runCatching {
+            ConsoleTab.valueOf(savedStateHandle.get<String>(KEY_SELECTED_TAB) ?: ConsoleTab.CONSOLE.name)
+        }.getOrDefault(ConsoleTab.CONSOLE),
+    )
     val selectedTab: StateFlow<ConsoleTab> = _selectedTab.asStateFlow()
 
     private val _aiPlan = MutableStateFlow<AiCoachPlan?>(null)
@@ -125,6 +131,7 @@ class CornerBellViewModel @JvmOverloads constructor(
 
     fun selectTab(tab: ConsoleTab) {
         _selectedTab.value = tab
+        savedStateHandle[KEY_SELECTED_TAB] = tab.name
     }
 
     fun toggleStartPause() = coordinator.toggleStartPause()
@@ -181,6 +188,7 @@ class CornerBellViewModel @JvmOverloads constructor(
             )
             dao.upsertPreset(preset.toEntity())
             coordinator.selectPreset(preset)
+            selectTab(ConsoleTab.CONSOLE)
             _snackbarMessage.value = "Loaded preset: ${preset.name}"
         }
     }
@@ -472,5 +480,9 @@ class CornerBellViewModel @JvmOverloads constructor(
     fun consumeMessage() {
         _snackbarMessage.value = null
         billingManager.clearStatusMessage()
+    }
+
+    companion object {
+        private const val KEY_SELECTED_TAB = "selected_tab"
     }
 }

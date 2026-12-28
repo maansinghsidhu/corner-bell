@@ -18,4 +18,4 @@
 
 ## Privasi & Lisensi
 - Tanpa iklan, tanpa pelacak iklan pihak ketiga, timer inti 100% offline.
-- Dilisensikan di bawah Apache-2.0 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Dilisensikan di bawah Apache-2.0 — Northfield Software LTD (`support@northfieldsoftware.co.uk`).

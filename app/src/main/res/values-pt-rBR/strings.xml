@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">RPE MÉD</string>
     <string name="action_export_csv">Exportar CSV</string>
     <string name="action_export_json">Exportar JSON</string>
+    <string name="action_import_json">Importar JSON</string>
     <string name="action_export_pdf">PDF de Prontidão</string>
     <string name="action_export_pdf_pro">PDF de Prontidão (Pro)</string>
     <string name="camp_empty_title">Nenhuma Sessão Registrada</string>

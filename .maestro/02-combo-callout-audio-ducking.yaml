@@ -1,0 +1,46 @@
+appId: com.northfield.cornerbell
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "canvas_radial_ring"
+- scrollUntilVisible:
+    element:
+      id: "tag_chip_audio_ducking"
+    direction: DOWN
+- tapOn:
+    id: "tag_chip_audio_ducking"
+- tapOn:
+    id: "tag_chip_audio_ducking"
+- tapOn:
+    id: "tag_chip_voice_callout"
+- tapOn:
+    id: "tag_chip_voice_callout"
+- tapOn:
+    id: "tag_btn_next_combo"
+- tapOn:
+    id: "tag_tab_combos"
+- assertVisible:
+    id: "tag_txt_combo_preview"
+- tapOn:
+    id: "tag_btn_preview_combo"
+- tapOn:
+    id: "tag_btn_new_deck"
+- tapOn:
+    id: "tag_input_deck_name"
+- inputText: "Counter Muay Thai"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "tag_btn_save_deck"
+    direction: DOWN
+- tapOn:
+    id: "tag_btn_save_deck"
+- assertVisible: "Counter Muay Thai"
+- tapOn:
+    id: "tag_tab_console"
+- tapOn:
+    id: "tag_btn_start_pause"
+- takeScreenshot: "02-combo-callout-audio-ducking"
+- tapOn:
+    id: "tag_btn_reset_timer"

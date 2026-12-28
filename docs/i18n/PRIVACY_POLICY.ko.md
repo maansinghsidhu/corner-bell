@@ -2,7 +2,7 @@
 
 **시행일:** 2026년 12월 28일  
 **개발사:** Northfield Software LTD (Maani Singh)  
-**문의:** `maanindersinghsidhu@gmail.com`  
+**문의:** `support@northfieldsoftware.co.uk`  
 **주소:** 89 Queens Head Road, Birmingham, United Kingdom
 
 ## 1. 오프라인 우선 아키텍처
@@ -17,4 +17,4 @@ CornerBell은 라운드 타이머, 황동 벨 합성, 오디오 더킹, 마르�
 - `POST_NOTIFICATIONS`: 잠금 화면 라운드 컨트롤(일시정지, 건너뛰기, 중지)을 표시합니다.
 
 ## 4. 데이터 삭제
-앱 내에서 언제든지 로컬 캠프 로그, 커스텀 프리셋, 콤보 덱을 삭제하거나 로그아웃한 후 `maanindersinghsidhu@gmail.com`으로 이메일을 보내 전체 계정 데이터 삭제를 요청할 수 있습니다.
+앱 내에서 언제든지 로컬 캠프 로그, 커스텀 프리셋, 콤보 덱을 삭제하거나 로그아웃한 후 `support@northfieldsoftware.co.uk`으로 이메일을 보내 전체 계정 데이터 삭제를 요청할 수 있습니다.

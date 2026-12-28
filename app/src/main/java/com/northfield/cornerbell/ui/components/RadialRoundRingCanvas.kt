@@ -10,12 +10,11 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
-import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.sizeIn
+import androidx.compose.foundation.layout.size
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -44,7 +43,6 @@ import com.northfield.cornerbell.domain.engine.TimerEngineState
 import com.northfield.cornerbell.domain.model.TimerPhase
 import com.northfield.cornerbell.ui.theme.CornerGold
 import com.northfield.cornerbell.ui.theme.JetBrainsMonoFamily
-import com.northfield.cornerbell.ui.theme.RingsideCrimson
 import java.util.Locale
 import kotlin.math.cos
 import kotlin.math.sin
@@ -73,9 +71,7 @@ fun RadialRoundRingCanvas(
 
     Box(
         modifier = modifier
-            .fillMaxWidth()
-            .sizeIn(maxWidth = 290.dp, maxHeight = 290.dp)
-            .aspectRatio(1f)
+            .size(280.dp)
             .testTag("canvas_radial_ring")
             .pointerInput(gloveTapAnywhereEnabled) {
                 detectTapGestures(
@@ -124,12 +120,13 @@ fun RadialRoundRingCanvas(
                 style = MaterialTheme.typography.displayLarge.copy(
                     fontFamily = JetBrainsMonoFamily,
                     fontWeight = FontWeight.Bold,
-                    fontSize = 46.sp,
-                    lineHeight = 50.sp,
+                    fontSize = 38.sp,
+                    lineHeight = 42.sp,
                     fontFeatureSettings = "tnum",
                 ),
                 color = onSurface,
                 maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.testTag("txt_ring_countdown"),
             )
             Spacer(modifier = Modifier.height(6.dp))
@@ -171,11 +168,11 @@ fun RadialRoundRingCanvas(
 
 @Composable
 private fun phaseAccentColor(phase: TimerPhase): Color = when (phase) {
-    TimerPhase.PREP -> Color(0xFF94A3B8)
-    TimerPhase.ROUND -> RingsideCrimson
-    TimerPhase.WARNING_10S -> CornerGold
+    TimerPhase.PREP -> MaterialTheme.colorScheme.onSurfaceVariant
+    TimerPhase.ROUND -> MaterialTheme.colorScheme.primary
+    TimerPhase.WARNING_10S -> MaterialTheme.colorScheme.secondary
     TimerPhase.REST -> MaterialTheme.colorScheme.tertiary
-    TimerPhase.COMPLETED -> CornerGold
+    TimerPhase.COMPLETED -> MaterialTheme.colorScheme.secondary
     TimerPhase.IDLE -> MaterialTheme.colorScheme.primary
 }
 
@@ -199,10 +196,10 @@ private fun DrawScope.drawRoundTelemetryRings(
 ) {
     val diameter = size.minDimension
     val center = Offset(size.width / 2f, size.height / 2f)
-    val outerRadius = diameter / 2f - 10.dp.toPx()
-    val outerStroke = 14.dp.toPx()
-    val innerRadius = outerRadius - 24.dp.toPx()
-    val innerStroke = 6.dp.toPx()
+    val outerRadius = diameter / 2f - 18.dp.toPx()
+    val outerStroke = 12.dp.toPx()
+    val innerRadius = outerRadius - 22.dp.toPx()
+    val innerStroke = 5.dp.toPx()
 
     val totalRounds = timerState.preset.rounds.coerceAtLeast(1)
     val gapDegrees = if (totalRounds > 1) 6f else 0f

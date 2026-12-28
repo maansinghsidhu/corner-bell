@@ -2,7 +2,7 @@
 
 **生效日期：** 2026年12月28日  
 **发布者：** Northfield Software LTD (Maani Singh)  
-**联系邮箱：** `maanindersinghsidhu@gmail.com`  
+**联系邮箱：** `support@northfieldsoftware.co.uk`  
 **公司地址：** 89 Queens Head Road, Birmingham, United Kingdom
 
 ## 1. 离线优先架构
@@ -17,4 +17,4 @@ CornerBell 的回合计时器、黄铜钟声合成、音频压低、马尔可夫
 - `POST_NOTIFICATIONS`：显示锁屏回合控制（暂停、跳过、停止）。
 
 ## 4. 数据删除
-您随时可以在应用内删除任何本地训练营日志、自定义预设或组合牌组，或登出并通过发送电子邮件至 `maanindersinghsidhu@gmail.com` 请求彻底删除账号数据。
+您随时可以在应用内删除任何本地训练营日志、自定义预设或组合牌组，或登出并通过发送电子邮件至 `support@northfieldsoftware.co.uk` 请求彻底删除账号数据。

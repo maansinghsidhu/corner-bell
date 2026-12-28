@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">RATA-RATA RPE</string>
     <string name="action_export_csv">Ekspor CSV</string>
     <string name="action_export_json">Ekspor JSON</string>
+    <string name="action_import_json">Impor JSON</string>
     <string name="action_export_pdf">PDF Kesiapan</string>
     <string name="action_export_pdf_pro">PDF Kesiapan (Pro)</string>
     <string name="camp_empty_title">Belum Ada Sesi Kamp Tercatat</string>

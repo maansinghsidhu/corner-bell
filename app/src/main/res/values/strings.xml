@@ -75,6 +75,7 @@
     <string name="metric_avg_rpe">AVG RPE</string>
     <string name="action_export_csv">Export CSV</string>
     <string name="action_export_json">Export JSON</string>
+    <string name="action_import_json">Import JSON</string>
     <string name="action_export_pdf">Readiness PDF</string>
     <string name="action_export_pdf_pro">Readiness PDF (Pro)</string>
     <string name="camp_empty_title">No Camp Sessions Logged Yet</string>

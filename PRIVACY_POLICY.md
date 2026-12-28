@@ -2,7 +2,7 @@
 
 **Effective Date:** December 28, 2026  
 **Publisher:** Northfield Software LTD (Maani Singh)  
-**Contact:** `maanindersinghsidhu@gmail.com`  
+**Contact:** `support@northfieldsoftware.co.uk`  
 **Address:** 89 Queens Head Road, Birmingham, United Kingdom
 
 ## 1. Offline-First Architecture
@@ -17,4 +17,4 @@ CornerBell runs its round timer, brass bell synthesis, AudioFocus ducking, Marko
 - `POST_NOTIFICATIONS`: Display lock-screen round controls (Pause, Skip, Stop).
 
 ## 4. Data Deletion
-You may delete any local camp log, custom preset, or combo deck in-app at any time, or sign out and request full account data deletion by emailing `maanindersinghsidhu@gmail.com`.
+You may delete any local camp log, custom preset, or combo deck in-app at any time, or sign out and request full account data deletion by emailing `support@northfieldsoftware.co.uk`.

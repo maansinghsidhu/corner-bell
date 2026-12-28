@@ -1,0 +1,36 @@
+appId: com.northfield.cornerbell
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "canvas_radial_ring"
+- tapOn:
+    id: "tag_tab_matrix"
+- assertVisible:
+    id: "tag_card_timeline_matrix"
+- tapOn:
+    id: "tag_btn_new_preset"
+- tapOn:
+    id: "tag_input_preset_name"
+- inputText: "Sparring 4x2"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "tag_btn_save_preset"
+    direction: DOWN
+- tapOn:
+    id: "tag_btn_save_preset"
+- assertVisible: "Sparring 4x2"
+- scrollUntilVisible:
+    element:
+      id: "tag_btn_start_pause"
+    direction: DOWN
+- tapOn:
+    id: "tag_btn_start_pause"
+- assertVisible: "PAUSE BELL"
+- tapOn:
+    id: "tag_btn_skip_phase"
+- takeScreenshot: "01-custom-round-tempo-timer"
+- tapOn:
+    id: "tag_btn_reset_timer"
+- assertVisible: "START BELL"

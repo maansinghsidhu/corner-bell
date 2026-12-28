@@ -18,4 +18,4 @@
 
 ## 隐私与许可
 - 零广告，零第三方广告追踪器，100% 离线核心计时器。
-- 遵循 Apache-2.0 许可 — Northfield Software LTD (`maanindersinghsidhu@gmail.com`)。
+- 遵循 Apache-2.0 许可 — Northfield Software LTD (`support@northfieldsoftware.co.uk`)。

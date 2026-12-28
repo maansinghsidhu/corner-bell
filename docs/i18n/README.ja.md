@@ -18,4 +18,4 @@
 
 ## プライバシーとライセンス
 - 広告ゼロ、サードパーティ製広告トラッカーゼロ、100%オフラインのコアタイマー。
-- Apache-2.0ライセンス — Northfield Software LTD (`maanindersinghsidhu@gmail.com`).
+- Apache-2.0ライセンス — Northfield Software LTD (`support@northfieldsoftware.co.uk`).
