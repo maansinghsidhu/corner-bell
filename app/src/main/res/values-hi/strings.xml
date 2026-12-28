@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">औसत आरपीई</string>
     <string name="action_export_csv">CSV निर्यात करें</string>
     <string name="action_export_json">JSON निर्यात करें</string>
+    <string name="action_import_json">JSON आयात करें</string>
     <string name="action_export_pdf">तैयारी PDF</string>
     <string name="action_export_pdf_pro">तैयारी PDF (प्रो)</string>
     <string name="camp_empty_title">अभी तक कोई कैंप सत्र लॉग नहीं किया गया</string>

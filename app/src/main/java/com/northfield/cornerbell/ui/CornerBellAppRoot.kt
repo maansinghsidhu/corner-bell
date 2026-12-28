@@ -274,6 +274,7 @@ private fun CornerBellTopRail(
                                 MaterialTheme.colorScheme.onPrimaryContainer
                             },
                             maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
                         )
                     }
                 }

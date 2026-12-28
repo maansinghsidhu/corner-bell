@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">平均RPE</string>
     <string name="action_export_csv">CSVエクスポート</string>
     <string name="action_export_json">JSONエクスポート</string>
+    <string name="action_import_json">JSONをインポート</string>
     <string name="action_export_pdf">コンディションPDF</string>
     <string name="action_export_pdf_pro">コンディションPDF (Pro)</string>
     <string name="camp_empty_title">キャンプセッションがまだ記録されていません</string>

@@ -4,11 +4,11 @@
     @kotlinx.serialization.Serializable <fields>;
     @kotlinx.serialization.SerialName <fields>;
 }
--keep,includedescriptorclasses class com.northfield.cornerbell.domain.model.**$$serializer { *; }
--keepclassmembers class com.northfield.cornerbell.domain.model.** {
+-keep,includedescriptorclasses class com.northfield.cornerbell.**$$serializer { *; }
+-keepclassmembers class com.northfield.cornerbell.** {
     *** Companion;
 }
--keepclasseswithmembers class com.northfield.cornerbell.domain.model.** {
+-keepclasseswithmembers class com.northfield.cornerbell.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 

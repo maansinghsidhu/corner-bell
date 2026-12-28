@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">متوسط RPE</string>
     <string name="action_export_csv">تصدير CSV</string>
     <string name="action_export_json">تصدير JSON</string>
+    <string name="action_import_json">استيراد JSON</string>
     <string name="action_export_pdf">ملف PDF الجاهزية</string>
     <string name="action_export_pdf_pro">ملف PDF الجاهزية (احترافي)</string>
     <string name="camp_empty_title">لم يتم تسجيل أي جلسات معسكر بعد</string>

@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">평균 RPE</string>
     <string name="action_export_csv">CSV 내보내기</string>
     <string name="action_export_json">JSON 내보내기</string>
+    <string name="action_import_json">JSON 가져오기</string>
     <string name="action_export_pdf">컨디션 PDF</string>
     <string name="action_export_pdf_pro">컨디션 PDF (Pro)</string>
     <string name="camp_empty_title">기록된 캠프 세션이 없습니다</string>

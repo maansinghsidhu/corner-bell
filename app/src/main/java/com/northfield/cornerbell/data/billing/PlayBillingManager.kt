@@ -13,6 +13,7 @@ import com.android.billingclient.api.Purchase
 import com.android.billingclient.api.PurchasesUpdatedListener
 import com.android.billingclient.api.QueryProductDetailsParams
 import com.android.billingclient.api.QueryPurchasesParams
+import com.northfield.cornerbell.BuildConfig
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -46,7 +47,7 @@ data class BillingEntitlementState(
     val statusMessage: String? = null,
 ) {
     val isProActive: Boolean
-        get() = isBillingPro || isDebugPreviewPro
+        get() = isBillingPro || (BuildConfig.DEBUG && isDebugPreviewPro)
 }
 
 class PlayBillingManager(context: Context) : PurchasesUpdatedListener {
@@ -222,17 +223,21 @@ class PlayBillingManager(context: Context) : PurchasesUpdatedListener {
             .setProductType(BillingClient.ProductType.SUBS)
             .build()
         billingClient.queryPurchasesAsync(subsParams) { subsResult, subsList ->
-            if (subsResult.responseCode == BillingClient.BillingResponseCode.OK) {
+            val subsOk = subsResult.responseCode == BillingClient.BillingResponseCode.OK
+            if (subsOk) {
                 activePurchases.addAll(subsList)
             }
             val inAppParams = QueryPurchasesParams.newBuilder()
                 .setProductType(BillingClient.ProductType.INAPP)
                 .build()
             billingClient.queryPurchasesAsync(inAppParams) { inAppResult, inAppList ->
-                if (inAppResult.responseCode == BillingClient.BillingResponseCode.OK) {
+                val inAppOk = inAppResult.responseCode == BillingClient.BillingResponseCode.OK
+                if (inAppOk) {
                     activePurchases.addAll(inAppList)
                 }
-                handlePurchases(activePurchases)
+                if (subsOk && inAppOk) {
+                    handlePurchases(activePurchases)
+                }
             }
         }
     }
@@ -271,12 +276,16 @@ class PlayBillingManager(context: Context) : PurchasesUpdatedListener {
         }
     }
 
-    private fun acknowledgePurchase(purchaseToken: String) {
+    private fun acknowledgePurchase(purchaseToken: String, attempt: Int = 1) {
         scope.launch {
             val params = AcknowledgePurchaseParams.newBuilder()
                 .setPurchaseToken(purchaseToken)
                 .build()
-            billingClient.acknowledgePurchase(params) { }
+            billingClient.acknowledgePurchase(params) { result ->
+                if (result.responseCode != BillingClient.BillingResponseCode.OK && attempt < 3) {
+                    acknowledgePurchase(purchaseToken, attempt + 1)
+                }
+            }
         }
     }
 

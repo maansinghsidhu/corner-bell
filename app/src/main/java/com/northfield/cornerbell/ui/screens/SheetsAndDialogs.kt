@@ -40,6 +40,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
@@ -57,6 +58,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.northfield.cornerbell.BuildConfig
 import com.northfield.cornerbell.R
 import com.northfield.cornerbell.data.billing.ProPlanTier
 import com.northfield.cornerbell.data.local.CornerBellUserPrefs
@@ -76,9 +78,11 @@ fun ProPaywallSheet(
     val prefs by viewModel.userPrefs.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val activity = context as? Activity
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        sheetState = sheetState,
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(
@@ -215,30 +219,32 @@ fun ProPaywallSheet(
                 Text(stringResource(R.string.action_restore_purchases))
             }
 
-            HorizontalDivider()
+            if (BuildConfig.DEBUG) {
+                HorizontalDivider()
 
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = stringResource(R.string.debug_pro_preview_title),
-                        style = MaterialTheme.typography.titleMedium,
-                        color = MaterialTheme.colorScheme.onSurface,
-                    )
-                    Text(
-                        text = stringResource(R.string.debug_pro_preview_subtitle),
-                        style = MaterialTheme.typography.labelMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = stringResource(R.string.debug_pro_preview_title),
+                            style = MaterialTheme.typography.titleMedium,
+                            color = MaterialTheme.colorScheme.onSurface,
+                        )
+                        Text(
+                            text = stringResource(R.string.debug_pro_preview_subtitle),
+                            style = MaterialTheme.typography.labelMedium,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        )
+                    }
+                    Switch(
+                        checked = prefs.debugProPreview,
+                        onCheckedChange = viewModel::setDebugProPreview,
+                        modifier = Modifier.testTag("tag_switch_debug_pro"),
                     )
                 }
-                Switch(
-                    checked = prefs.debugProPreview,
-                    onCheckedChange = viewModel::setDebugProPreview,
-                    modifier = Modifier.testTag("tag_switch_debug_pro"),
-                )
             }
 
             Spacer(modifier = Modifier.height(12.dp))
@@ -257,9 +263,11 @@ fun SettingsSheet(
     val isSyncing by viewModel.isSyncing.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val activity = context as? Activity
+    val settingsSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        sheetState = settingsSheetState,
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(
@@ -304,12 +312,14 @@ fun SettingsSheet(
                 onCheckedChange = viewModel::setGloveTapAnywhereEnabled,
                 tag = "tag_switch_glove_tap",
             )
-            SettingSwitchRow(
-                title = stringResource(R.string.debug_pro_preview_title),
-                checked = userPrefs.debugProPreview,
-                onCheckedChange = viewModel::setDebugProPreview,
-                tag = "tag_switch_settings_debug_pro",
-            )
+            if (BuildConfig.DEBUG) {
+                SettingSwitchRow(
+                    title = stringResource(R.string.debug_pro_preview_title),
+                    checked = userPrefs.debugProPreview,
+                    onCheckedChange = viewModel::setDebugProPreview,
+                    tag = "tag_switch_settings_debug_pro",
+                )
+            }
 
             HorizontalDivider()
 
@@ -432,9 +442,11 @@ fun NewPresetSheet(
     var restSeconds by rememberSaveable { mutableIntStateOf(60) }
     var tempoBpm by rememberSaveable { mutableIntStateOf(30) }
     var isPyramid by rememberSaveable { mutableStateOf(false) }
+    val presetSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        sheetState = presetSheetState,
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(
@@ -537,9 +549,11 @@ fun NewDeckSheet(
     var discipline by rememberSaveable { mutableStateOf(Discipline.BOXING) }
     var intervalMs by rememberSaveable { mutableFloatStateOf(3200f) }
     var defenseProb by rememberSaveable { mutableFloatStateOf(0.30f) }
+    val deckSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        sheetState = deckSheetState,
         containerColor = MaterialTheme.colorScheme.surfaceContainer,
     ) {
         Column(

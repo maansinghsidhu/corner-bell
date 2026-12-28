@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">ORT. RPE</string>
     <string name="action_export_csv">CSV Dışa Aktar</string>
     <string name="action_export_json">JSON Dışa Aktar</string>
+    <string name="action_import_json">JSON İçe Aktar</string>
     <string name="action_export_pdf">Hazırlık PDF\'i</string>
     <string name="action_export_pdf_pro">Hazırlık PDF\'i (Pro)</string>
     <string name="camp_empty_title">Henüz Kamp Oturumu Kaydedilmedi</string>

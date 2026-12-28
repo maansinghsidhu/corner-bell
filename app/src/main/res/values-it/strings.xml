@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">RPE MEDIO</string>
     <string name="action_export_csv">Esporta CSV</string>
     <string name="action_export_json">Esporta JSON</string>
+    <string name="action_import_json">Importa JSON</string>
     <string name="action_export_pdf">PDF di prontezza</string>
     <string name="action_export_pdf_pro">PDF di prontezza (Pro)</string>
     <string name="camp_empty_title">Nessuna sessione di camp registrata</string>

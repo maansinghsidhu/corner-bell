@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">平均 RPE</string>
     <string name="action_export_csv">导出 CSV</string>
     <string name="action_export_json">导出 JSON</string>
+    <string name="action_import_json">导入 JSON</string>
     <string name="action_export_pdf">状态评估 PDF</string>
     <string name="action_export_pdf_pro">状态评估 PDF (Pro)</string>
     <string name="camp_empty_title">尚无训练营记录</string>

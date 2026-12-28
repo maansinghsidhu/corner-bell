@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">DURCHSCHN. RPE</string>
     <string name="action_export_csv">CSV exportieren</string>
     <string name="action_export_json">JSON exportieren</string>
+    <string name="action_import_json">JSON importieren</string>
     <string name="action_export_pdf">Bereitschafts-PDF</string>
     <string name="action_export_pdf_pro">Bereitschafts-PDF (Pro)</string>
     <string name="camp_empty_title">Noch keine Campsitzungen protokolliert</string>

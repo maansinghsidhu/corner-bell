@@ -74,6 +74,7 @@
     <string name="metric_avg_rpe">RPE PROM</string>
     <string name="action_export_csv">Exportar CSV</string>
     <string name="action_export_json">Exportar JSON</string>
+    <string name="action_import_json">Importar JSON</string>
     <string name="action_export_pdf">PDF de Preparación</string>
     <string name="action_export_pdf_pro">PDF de Preparación (Pro)</string>
     <string name="camp_empty_title">Sin Sesiones Registradas Aún</string>

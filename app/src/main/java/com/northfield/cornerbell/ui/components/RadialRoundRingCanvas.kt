@@ -44,7 +44,6 @@ import com.northfield.cornerbell.domain.engine.TimerEngineState
 import com.northfield.cornerbell.domain.model.TimerPhase
 import com.northfield.cornerbell.ui.theme.CornerGold
 import com.northfield.cornerbell.ui.theme.JetBrainsMonoFamily
-import com.northfield.cornerbell.ui.theme.RingsideCrimson
 import java.util.Locale
 import kotlin.math.cos
 import kotlin.math.sin
@@ -124,12 +123,13 @@ fun RadialRoundRingCanvas(
                 style = MaterialTheme.typography.displayLarge.copy(
                     fontFamily = JetBrainsMonoFamily,
                     fontWeight = FontWeight.Bold,
-                    fontSize = 46.sp,
-                    lineHeight = 50.sp,
+                    fontSize = 38.sp,
+                    lineHeight = 42.sp,
                     fontFeatureSettings = "tnum",
                 ),
                 color = onSurface,
                 maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
                 modifier = Modifier.testTag("txt_ring_countdown"),
             )
             Spacer(modifier = Modifier.height(6.dp))
@@ -171,11 +171,11 @@ fun RadialRoundRingCanvas(
 
 @Composable
 private fun phaseAccentColor(phase: TimerPhase): Color = when (phase) {
-    TimerPhase.PREP -> Color(0xFF94A3B8)
-    TimerPhase.ROUND -> RingsideCrimson
-    TimerPhase.WARNING_10S -> CornerGold
+    TimerPhase.PREP -> MaterialTheme.colorScheme.onSurfaceVariant
+    TimerPhase.ROUND -> MaterialTheme.colorScheme.primary
+    TimerPhase.WARNING_10S -> MaterialTheme.colorScheme.secondary
     TimerPhase.REST -> MaterialTheme.colorScheme.tertiary
-    TimerPhase.COMPLETED -> CornerGold
+    TimerPhase.COMPLETED -> MaterialTheme.colorScheme.secondary
     TimerPhase.IDLE -> MaterialTheme.colorScheme.primary
 }
 
