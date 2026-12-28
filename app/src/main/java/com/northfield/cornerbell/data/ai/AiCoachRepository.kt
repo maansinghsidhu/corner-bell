@@ -216,8 +216,10 @@ class AiCoachRepository(context: Context) {
         isPressure: Boolean,
     ): String {
         val stanceLabel = stance.name.lowercase().replaceFirstChar { it.uppercase() }
-        val isClinch = "clinch" in lowerNotes || "knee" in lowerNotes ||
-            "elbow" in lowerNotes || discipline == Discipline.MUAY_THAI
+        val isClinch = "clinch" in lowerNotes ||
+            "knee" in lowerNotes ||
+            "elbow" in lowerNotes ||
+            discipline == Discipline.MUAY_THAI
         val isGrapple = "sprawl" in lowerNotes || "takedown" in lowerNotes || discipline == Discipline.MMA
         return when {
             isClinch -> "$stanceLabel Clinch & 8-Limbs"
