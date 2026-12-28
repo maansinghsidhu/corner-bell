@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Temporizador con atenuación de audio segura, campana de bronce y clapper de 10s
+• Anillo radial para guantes y teleprompter de combos en vivo con cadenas de Markov
+• Matriz de línea de tiempo de asaltos, preajustes y registros CSV/JSON
+• Controles en pantalla de bloqueo, Quick Settings Tile y Widget Glance
+• Pro opcional: Entrenador IA de campamento, sincronización cloud e informes PDF

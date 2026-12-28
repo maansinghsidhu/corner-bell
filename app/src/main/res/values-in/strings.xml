@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">Konsol</string>
+    <string name="tab_matrix">Matriks</string>
+    <string name="tab_combos">Kombo</string>
+    <string name="tab_camp">Kamp</string>
+
+    <string name="badge_pro_active">PRO AKTIF</string>
+    <string name="badge_upgrade_pro">PRO PASS</string>
+    <string name="cd_pro_pass">Buka CornerBell Pro Pass</string>
+    <string name="cd_settings">Buka Pengaturan &amp; Sinkronisasi Cloud</string>
+    <string name="cd_delete_preset">Hapus preset kustom</string>
+    <string name="cd_load_preset">Muat preset ke konsol</string>
+    <string name="cd_delete_deck">Hapus dek kustom</string>
+    <string name="cd_activate_deck">Aktifkan dek kombo</string>
+    <string name="cd_delete_session">Hapus sesi kamp</string>
+
+    <string name="phase_ready">SIAP</string>
+    <string name="phase_prep">BERSIAPLAH</string>
+    <string name="phase_round_num">ROUND %1$d / %2$d</string>
+    <string name="phase_warning_10s">10D KLAPER</string>
+    <string name="phase_rest">ISTIRAHAT</string>
+    <string name="phase_completed">BEL SELESAI</string>
+
+    <string name="glove_tap_hint">Ketuk lingkaran untuk Mulai/Jeda • Tahan untuk Reset</string>
+    <string name="label_active_round_matrix">MATRIKS AKTIF</string>
+    <string name="label_active_combo_deck">DEK PANGGILAN</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">MULAI BEL</string>
+    <string name="action_pause_round">JEDA BEL</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_resume">Lanjutkan</string>
+    <string name="action_skip">Lewati</string>
+    <string name="action_stop">Berhenti</string>
+    <string name="action_next_combo">Kombo</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_cancel">Batal</string>
+
+    <string name="toggle_music_ducking">Peredupan Musik</string>
+    <string name="toggle_voice_callouts">Panggilan Suara</string>
+    <string name="toggle_tempo_bell_bpm">Tempo %1$d BPM</string>
+    <string name="console_telemetry_footer">Kombo dipanggil: %1$d • Isyarat berikut: %2$s</string>
+
+    <string name="matrix_title">MATRIKS LINIMASA ROUND</string>
+    <string name="matrix_subtitle">Konfigurasikan blok round, peringatan klaper 10s, dan irama bel tempo.</string>
+    <string name="action_new_preset">Preset Baru</string>
+    <string name="matrix_total_minutes">Total %1$d:%2$02d</string>
+    <string name="matrix_legend_line">Persiapan %1$ds • Kerja %2$ds • Klaper %3$ds • Istirahat %4$ds</string>
+    <string name="badge_pyramid_pro">PIRAMIDA PRO</string>
+    <string name="preset_detail_line">%1$d round • %2$ds kerja / %3$ds istirahat • %4$d BPM</string>
+
+    <string name="combos_title">DEK PANGGILAN KOMBO</string>
+    <string name="combos_subtitle">Urutan pukulan rantai Markov dengan isyarat sikap dan pertahanan.</string>
+    <string name="action_new_deck">Dek Baru</string>
+    <string name="action_roll_combo">Gulir Kombo</string>
+    <string name="label_callout_cadence_sec">Irama panggilan: %1$.1f s</string>
+    <string name="label_defense_cue_pct" formatted="false">Frekuensi isyarat pertahanan: %1$d%%</string>
+    <string name="deck_meta_line">%1$d pukulan • %2$.1f s irama</string>
+
+    <string name="ai_coach_title">Pelatih Kamp Pertarungan AI</string>
+    <string name="ai_coach_subtitle">Didukung oleh Gemini 2.5 Flash untuk mengubah catatan sparing menjadi matriks round dan dek kombo.</string>
+    <string name="ai_coach_prompt_label">Fokus sparing atau tujuan kamp</string>
+    <string name="ai_coach_prompt_hint">cth. Sudut counter southpaw, lutut clinch Muay Thai</string>
+    <string name="action_generate_ai_plan">Buat Rencana Pelatih</string>
+    <string name="action_apply_ai_plan">Simpan Rencana &amp; Muat Konsol</string>
+    <string name="action_unlock_apply_ai_plan">Buka Pro untuk Menyimpan Rencana Pelatih</string>
+
+    <string name="camp_title">CATATAN KAMP PERTARUNGAN</string>
+    <string name="camp_subtitle">Lacak volume sparing, kesiapan RPE, dan ekspor laporan gym.</string>
+    <string name="action_log_session">Catat Latihan</string>
+    <string name="metric_rounds">ROUND</string>
+    <string name="metric_minutes">MENIT</string>
+    <string name="metric_avg_rpe">RATA-RATA RPE</string>
+    <string name="action_export_csv">Ekspor CSV</string>
+    <string name="action_export_json">Ekspor JSON</string>
+    <string name="action_export_pdf">PDF Kesiapan</string>
+    <string name="action_export_pdf_pro">PDF Kesiapan (Pro)</string>
+    <string name="camp_empty_title">Belum Ada Sesi Kamp Tercatat</string>
+    <string name="camp_empty_body">Jalankan round di Konsol atau catat latihan sparing secara manual untuk membangun catatan kesiapan Anda.</string>
+    <string name="action_log_first_session">Catat Sesi Pertama</string>
+    <string name="session_stats_line">%1$d round • %2$d mnt • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">Buka perencanaan kamp Pelatih AI, sinkronisasi cloud multi-perangkat, bank kombo tak terbatas, dan PDF kesiapan.</string>
+    <string name="pro_pending_notice">Pembelian Google Play Anda sedang menunggu konfirmasi. Pro terbuka otomatis setelah selesai.</string>
+    <string name="pro_benefit_ai">Rencana Pelatih Kamp AI &amp; Pembuat Kombo</string>
+    <string name="pro_benefit_sync">Sinkronisasi Cloud Multi-perangkat via Google Sign-In</string>
+    <string name="pro_benefit_pdf">Laporan PDF Kesiapan Kamp Siap Pelatih</string>
+    <string name="pro_benefit_unlimited">Bank kombo kustom tak terbatas &amp; piramida bel tempo</string>
+    <string name="pro_plan_yearly_cta">Pro Tahunan — %1$s / thn (Nilai Terbaik)</string>
+    <string name="pro_plan_monthly_cta">Bulanan — %1$s</string>
+    <string name="pro_plan_lifetime_cta">Seumur Hidup — %1$s</string>
+    <string name="action_restore_purchases">Pulihkan Pembelian</string>
+
+    <string name="debug_pro_preview_title">Pratinjau Pro Debug / QA</string>
+    <string name="debug_pro_preview_subtitle">Tombol pratinjau lokal untuk pengujian offline fitur Pro.</string>
+
+    <string name="settings_title">PENGATURAN &amp; SINKRONISASI</string>
+    <string name="settings_theme_label">Tema Tampilan</string>
+    <string name="settings_dynamic_color">Warna Dinamis Material You</string>
+    <string name="settings_glove_tap">Kontrol Cincin Sarung Tangan Ketuk Di Mana Saja</string>
+    <string name="settings_cloud_sync_title">Sinkronisasi Cloud Opsional</string>
+    <string name="cloud_signed_in_as">Masuk sebagai %1$s</string>
+    <string name="cloud_signed_out_hint" formatted="false">Timer inti dan catatan bekerja 100% offline. Masuk secara opsional untuk menyinkronkan antar perangkat.</string>
+    <string name="action_google_signin">Google Sign-In</string>
+    <string name="action_sign_out">Keluar</string>
+    <string name="action_sync_now">Sinkronkan Sekarang</string>
+    <string name="action_privacy_policy">Kebijakan Privasi</string>
+
+    <string name="new_preset_title">PRESET ROUND BARU</string>
+    <string name="field_preset_name">Nama preset</string>
+    <string name="field_rounds_count">Round: %1$d</string>
+    <string name="field_round_minutes">Panjang round: %1$d mnt</string>
+    <string name="field_rest_seconds">Interval istirahat: %1$d s</string>
+    <string name="field_tempo_bpm">Bel tempo: %1$d BPM</string>
+    <string name="field_pyramid_mode">Piramida Tempo Progresif (Pro)</string>
+    <string name="action_save_and_load">Simpan &amp; Muat Konsol</string>
+
+    <string name="new_deck_title">DEK KOMBO BARU</string>
+    <string name="field_deck_name">Nama dek</string>
+    <string name="action_save_deck">Simpan Dek Kombo</string>
+
+    <string name="dialog_log_session_title">Catat Latihan Kamp Pertarungan</string>
+    <string name="field_session_title">Judul sesi</string>
+    <string name="field_session_minutes">Durasi: %1$d mnt</string>
+    <string name="field_session_rpe">RPE Sesi: %1$d / 10</string>
+    <string name="field_session_notes">Catatan sparing atau teknik</string>
+    <string name="action_save_log">Simpan Catatan</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">Shadowbox 3x3</string>
+    <string name="shortcut_3x3_long">Mulai Timer Boxing 3x3</string>
+    <string name="shortcut_5x3_short">Muay Thai 5x3</string>
+    <string name="shortcut_5x3_long">Mulai Timer Muay Thai 5x3</string>
+    <string name="notif_channel_timer_name">Round Aktif CornerBell</string>
+    <string name="notif_channel_timer_desc">Timer round layar kunci dan kontrol panggilan audio.</string>
+    <string name="widget_description">Timer round boxing &amp; MMA cepat dan ringkasan kamp.</string>
+    <string name="widget_sessions_badge">%1$d catatan</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">Mulai Bel</string>
+</resources>

@@ -1,0 +1,21 @@
+Treine sem tocar no celular ou brigar com seu reprodutor de música. O CornerBell é um cronômetro de precisão para boxe, Muay Thai e MMA projetado para academias reais.
+
+ATENUAÇÃO DE MÚSICA SEGURA
+Diferente de cronômetros que silenciam ou fecham o Spotify, o CornerBell usa a atenuação de áudio do Android para abaixar brevemente a música durante chamadas e sinos, restaurando o volume suavemente.
+
+CONSOLE E ANEL TÁTICO PARA LUVAS
+• Controles grandes (64dp+) e toque em qualquer lugar do anel para luvas de 16oz
+• Sino de bronze sintetizado, aviso de clapper de 10 segundos e sino de tempo
+• Teleprompter ao vivo com sequências de Markov
+
+MATRIZ DE ROUNDS E DECKS DE COMBOS
+• Predefinições para Boxe (3x3, 3x2), Muay Thai (5x3), MMA (3x5) e HIIT
+• Criador personalizado com preparação, trabalho, clapper, descanso e BPM de tempo
+• Bancos de combos ponderados por Markov para Ortodoxo, Canhoto, Muay Thai e MMA
+• Controles de mídia na tela de bloqueio, Quick Settings Tile e Widget Glance
+
+REGISTRO DE CAMP E PRO
+• Histórico Room 100% offline com rastreamento RPE e exportação CSV/JSON segura
+• CornerBell Pro opcional: Treinador IA Gemini 2.5 Flash, sincronização em nuvem, decks ilimitados e relatórios PDF de prontidão.
+
+Zero anúncios. Zero cadastros obrigatórios. Feito para lutadores e treinadores.

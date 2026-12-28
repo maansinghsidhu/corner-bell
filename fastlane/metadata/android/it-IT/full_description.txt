@@ -1,0 +1,21 @@
+Allenati senza toccare il telefono o litigare con il lettore musicale. CornerBell è un preciso timer per combo di boxe, timer per round di Muay Thai e campanella a intervalli MMA progettata per i veri pavimenti da palestra.
+
+AUDIOFOCUS DUCKING PROTETTO PER LA MUSICA
+A differenza dei timer che interrompono o fanno crashare Spotify, CornerBell utilizza l'attenuazione audio transitoria di Android per abbassare brevemente la musica durante le chiamate di combo e i rintocchi, ripristinando poi il volume pieno.
+
+CONSOLE E RING RADIALE A PROVA DI GUANTO
+• Controlli di trasporto sovradimensionati da oltre 64 dp e controllo ad anello ovunque per guanti da 16 once
+• Campana da round in ottone sintetizzato, avviso clapper in legno da 10 secondi e campanella del tempo sincronizzata al polso
+• Ticker teleprompter per combo di colpi in tempo reale con sequenze a catena di Markov
+
+MATRIX CRONOLOGIA ROUND E MAZZI COMBO
+• Preset integrati per Boxe (3x3, 3x2), Muay Thai (5x3), MMA (3x5) e HIIT al sacco
+• Costruttore di round personalizzato con preparazione, lavoro, clapper di 10s, riposo e BPM di tempo
+• Banche combo Markov ponderate per ortodossi, mancini, 8 arti di Muay Thai e drill di sprawl MMA
+• Controlli multimediali sulla schermata di blocco, riquadro impostazioni rapide, scorciatoie app e widget Glance
+
+REGISTRO FIGHT CAMP E STRUMENTI PRO
+• Registro di allenamento Room 100% offline con monitoraggio RPE ed esportazione CSV/JSON sicura per formule
+• CornerBell Pro opzionale: Coach IA Gemini 2.5 Flash Fight Camp, sincronizzazione cloud Google Sign-In, banche combo personalizzate illimitate e report PDF di prontezza pronti per il coach.
+
+Zero pubblicità. Zero registrazione obbligatoria. Creato per fighter e coach.

@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">控制台</string>
+    <string name="tab_matrix">矩阵</string>
+    <string name="tab_combos">组合拳</string>
+    <string name="tab_camp">训练营</string>
+
+    <string name="badge_pro_active">PRO 已激活</string>
+    <string name="badge_upgrade_pro">PRO 通行证</string>
+    <string name="cd_pro_pass">打开 CornerBell Pro 通行证</string>
+    <string name="cd_settings">打开设置与云同步</string>
+    <string name="cd_delete_preset">删除自定义预设</string>
+    <string name="cd_load_preset">加载预设至控制台</string>
+    <string name="cd_delete_deck">删除自定义牌组</string>
+    <string name="cd_activate_deck">激活组合拳牌组</string>
+    <string name="cd_delete_session">删除训练营记录</string>
+
+    <string name="phase_ready">准备</string>
+    <string name="phase_prep">即将开始</string>
+    <string name="phase_round_num">第 %1$d / %2$d 回合</string>
+    <string name="phase_warning_10s">10秒木板击打提示</string>
+    <string name="phase_rest">间歇休息</string>
+    <string name="phase_completed">钟声结束</string>
+
+    <string name="glove_tap_hint">点击圆环开始/暂停 • 长按重置</string>
+    <string name="label_active_round_matrix">当前矩阵</string>
+    <string name="label_active_combo_deck">呼叫牌组</string>
+    <string name="preset_compact_stats">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">开始钟声</string>
+    <string name="action_pause_round">暂停钟声</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_skip">跳过</string>
+    <string name="action_stop">停止</string>
+    <string name="action_next_combo">组合拳</string>
+    <string name="action_reset">重置</string>
+    <string name="action_cancel">取消</string>
+
+    <string name="toggle_music_ducking">音乐声音压低</string>
+    <string name="toggle_voice_callouts">语音呼叫</string>
+    <string name="toggle_tempo_bell_bpm">节拍 %1$d BPM</string>
+    <string name="console_telemetry_footer">已呼叫组合: %1$d • 下一步: %2$s</string>
+
+    <string name="matrix_title">回合时间轴矩阵</string>
+    <string name="matrix_subtitle">配置回合区块、10秒击打提示及节拍铃声节奏。</string>
+    <string name="action_new_preset">新建预设</string>
+    <string name="matrix_total_minutes">总计 %1$d:%2$02d</string>
+    <string name="matrix_legend_line">准备 %1$ds • 训练 %2$ds • 提示 %3$ds • 休息 %4$ds</string>
+    <string name="badge_pyramid_pro">PRO 金字塔</string>
+    <string name="preset_detail_line">%1$d 回合 • %2$ds 训练 / %3$ds 休息 • %4$d BPM</string>
+
+    <string name="combos_title">组合拳呼叫牌组</string>
+    <string name="combos_subtitle">带有站姿与防守提示的马尔可夫链打击序列。</string>
+    <string name="action_new_deck">新建牌组</string>
+    <string name="action_roll_combo">随机组合</string>
+    <string name="label_callout_cadence_sec">呼叫间隔: %1$.1f秒</string>
+    <string name="label_defense_cue_pct" formatted="false">防守提示频率: %1$d%%</string>
+    <string name="deck_meta_line">%1$d次打击 • %2$.1f秒间隔</string>
+
+    <string name="ai_coach_title">AI 格斗训练营教练</string>
+    <string name="ai_coach_subtitle">依托 Gemini 2.5 Flash 将实战笔记转化为回合矩阵与组合拳牌组。</string>
+    <string name="ai_coach_prompt_label">实战重点或训练目标</string>
+    <string name="ai_coach_prompt_hint">例如：南拳反击角度、泰拳箍颈膝撞</string>
+    <string name="action_generate_ai_plan">生成教练计划</string>
+    <string name="action_apply_ai_plan">保存计划并加载至控制台</string>
+    <string name="action_unlock_apply_ai_plan">升级 Pro 以保存教练计划</string>
+
+    <string name="camp_title">格斗训练营日志</string>
+    <string name="camp_subtitle">追踪实战训练量、RPE疲劳度并导出健身报告。</string>
+    <string name="action_log_session">记录训练</string>
+    <string name="metric_rounds">回合</string>
+    <string name="metric_minutes">分钟</string>
+    <string name="metric_avg_rpe">平均 RPE</string>
+    <string name="action_export_csv">导出 CSV</string>
+    <string name="action_export_json">导出 JSON</string>
+    <string name="action_export_pdf">状态评估 PDF</string>
+    <string name="action_export_pdf_pro">状态评估 PDF (Pro)</string>
+    <string name="camp_empty_title">尚无训练营记录</string>
+    <string name="camp_empty_body">在控制台运行一个回合或手动记录实战训练以建立您的状态日志。</string>
+    <string name="action_log_first_session">记录首次训练</string>
+    <string name="session_stats_line">%1$d 回合 • %2$d 分钟 • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">解锁 AI 教练训练营规划、多设备云同步、无限组合拳库及教练级状态评估 PDF 报告。</string>
+    <string name="pro_pending_notice">您的 Google Play 购买正在确认中。确认后 Pro 将自动解锁。</string>
+    <string name="pro_benefit_ai">AI 格斗训练营教练计划与组合生成器</string>
+    <string name="pro_benefit_sync">通过 Google 账号实现多设备云同步</string>
+    <string name="pro_benefit_pdf">教练级格斗训练营状态评估 PDF 报告</string>
+    <string name="pro_benefit_unlimited">无限自定义组合库 &amp; 节拍铃声金字塔</string>
+    <string name="pro_plan_yearly_cta">年度 Pro — %1$s / 年 (超值)</string>
+    <string name="pro_plan_monthly_cta">月度 — %1$s</string>
+    <string name="pro_plan_lifetime_cta">终身买断 — %1$s</string>
+    <string name="action_restore_purchases">恢复购买</string>
+
+    <string name="debug_pro_preview_title">调试 / QA Pro 预览</string>
+    <string name="debug_pro_preview_subtitle">用于离线测试 Pro 功能的本地预览开关。</string>
+
+    <string name="settings_title">设置与同步</string>
+    <string name="settings_theme_label">显示主题</string>
+    <string name="settings_dynamic_color">Material You 动态色彩</string>
+    <string name="settings_glove_tap">全屏触控拳套圆环控制</string>
+    <string name="settings_cloud_sync_title">可选云同步</string>
+    <string name="cloud_signed_in_as">已登录为 %1$s</string>
+    <string name="cloud_signed_out_hint" formatted="false">核心计时器和日志 100% 离线运行。可选择登录以在多设备间同步。</string>
+    <string name="action_google_signin">Google 登录</string>
+    <string name="action_sign_out">登出</string>
+    <string name="action_sync_now">立即同步</string>
+    <string name="action_privacy_policy">隐私政策</string>
+
+    <string name="new_preset_title">新建回合预设</string>
+    <string name="field_preset_name">预设名称</string>
+    <string name="field_rounds_count">回合数: %1$d</string>
+    <string name="field_round_minutes">回合时长: %1$d 分钟</string>
+    <string name="field_rest_seconds">间歇休息: %1$d 秒</string>
+    <string name="field_tempo_bpm">节拍铃声: %1$d BPM</string>
+    <string name="field_pyramid_mode">渐进节拍金字塔 (Pro)</string>
+    <string name="action_save_and_load">保存并加载至控制台</string>
+
+    <string name="new_deck_title">新建组合拳牌组</string>
+    <string name="field_deck_name">牌组名称</string>
+    <string name="action_save_deck">保存组合拳牌组</string>
+
+    <string name="dialog_log_session_title">记录格斗训练实战</string>
+    <string name="field_session_title">训练标题</string>
+    <string name="field_session_minutes">时长: %1$d 分钟</string>
+    <string name="field_session_rpe">训练 RPE: %1$d / 10</string>
+    <string name="field_session_notes">实战或技术心得备注</string>
+    <string name="action_save_log">保存日志</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">3x3 空击</string>
+    <string name="shortcut_3x3_long">启动 3x3 拳击计时器</string>
+    <string name="shortcut_5x3_short">5x3 泰拳</string>
+    <string name="shortcut_5x3_long">启动 5x3 泰拳计时器</string>
+    <string name="notif_channel_timer_name">CornerBell 活跃回合</string>
+    <string name="notif_channel_timer_desc">锁屏回合计时器与语音呼叫控制。</string>
+    <string name="widget_description">快速启动拳击与 MMA 回合计时器及训练摘要。</string>
+    <string name="widget_sessions_badge">%1$d 条日志</string>
+    <string name="widget_format_line">%1$dR × %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">开始钟声</string>
+</resources>

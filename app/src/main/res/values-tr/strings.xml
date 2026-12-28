@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">Konsol</string>
+    <string name="tab_matrix">Matris</string>
+    <string name="tab_combos">Kombolar</string>
+    <string name="tab_camp">Kamp</string>
+
+    <string name="badge_pro_active">PRO AKTİF</string>
+    <string name="badge_upgrade_pro">PRO PASS</string>
+    <string name="cd_pro_pass">CornerBell Pro Pass\'i aç</string>
+    <string name="cd_settings">Ayarlar ve Bulut Senkronizasyonunu aç</string>
+    <string name="cd_delete_preset">Özel şablonu sil</string>
+    <string name="cd_load_preset">Şablonu konsola yükle</string>
+    <string name="cd_delete_deck">Özel desteyi sil</string>
+    <string name="cd_activate_deck">Kombo destes etkinleştir</string>
+    <string name="cd_delete_session">Kamp oturumunu sil</string>
+
+    <string name="phase_ready">HAZIR</string>
+    <string name="phase_prep">HAZIRLAN</string>
+    <string name="phase_round_num">RAUND %1$d / %2$d</string>
+    <string name="phase_warning_10s">10S TOKMAK</string>
+    <string name="phase_rest">KÖŞE DİNLENMESİ</string>
+    <string name="phase_completed">RAUND TAMAMLANDI</string>
+
+    <string name="glove_tap_hint">Başlatmak/Duraklatmak için ringe dokun • Sıfırlamak için basılı tut</string>
+    <string name="label_active_round_matrix">AKTİF MATRİS</string>
+    <string name="label_active_combo_deck">ÇAĞRI DESTESİ</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">ZİLİ BAŞLAT</string>
+    <string name="action_pause_round">ZİLİ DURAKLAT</string>
+    <string name="action_pause">Duraklat</string>
+    <string name="action_resume">Devam Et</string>
+    <string name="action_skip">Atla</string>
+    <string name="action_stop">Durdur</string>
+    <string name="action_next_combo">Kombo</string>
+    <string name="action_reset">Sıfırla</string>
+    <string name="action_cancel">İptal</string>
+
+    <string name="toggle_music_ducking">Müzik Kısma</string>
+    <string name="toggle_voice_callouts">Sesli Komutlar</string>
+    <string name="toggle_tempo_bell_bpm">Tempo %1$d BPM</string>
+    <string name="console_telemetry_footer">Çağrılan kombolar: %1$d • Sonraki komut: %2$s</string>
+
+    <string name="matrix_title">RAUND ZAMAN ÇİZELGESİ MATRİSİ</string>
+    <string name="matrix_subtitle">Raund bloklarını, 10s tokmak uyarısını ve tempo zil temposunu yapılandırın.</string>
+    <string name="action_new_preset">Yeni Şablon</string>
+    <string name="matrix_total_minutes">Toplam %1$d:%2$02d</string>
+    <string name="matrix_legend_line">Hazırlık %1$ds • Çalışma %2$ds • Tokmak %3$ds • Dinlenme %4$ds</string>
+    <string name="badge_pyramid_pro">PRO PİRAMİT</string>
+    <string name="preset_detail_line">%1$d raund • %2$ds çalışma / %3$ds dinlenme • %4$d BPM</string>
+
+    <string name="combos_title">KOMBO ÇAĞRI DESTELERİ</string>
+    <string name="combos_subtitle">Duruş ve savunma ipuçlarıyla Markov zinciri vuruş sekansları.</string>
+    <string name="action_new_deck">Yeni Deste</string>
+    <string name="action_roll_combo">Kombo Çek</string>
+    <string name="label_callout_cadence_sec">Çağrı temposu: %1$.1f s</string>
+    <string name="label_defense_cue_pct" formatted="false">Savunma ipucu sıklığı: %1$d%%</string>
+    <string name="deck_meta_line">%1$d vuruş • %2$.1f s tempo</string>
+
+    <string name="ai_coach_title">Yapay Zeka Fight Camp Koçu</string>
+    <string name="ai_coach_subtitle">Sparring notlarını raund matrislerine ve kombo destelerine dönüştürmek için Gemini 2.5 Flash ile güçlendirilmiştir.</string>
+    <string name="ai_coach_prompt_label">Sparring odak noktası veya kamp hedefi</string>
+    <string name="ai_coach_prompt_hint">örn. Sol açーク kontr açıları, Muay Thai clinch dizleri</string>
+    <string name="action_generate_ai_plan">Koç Planı Oluştur</string>
+    <string name="action_apply_ai_plan">Planı Kaydet &amp; Konsola Yükle</string>
+    <string name="action_unlock_apply_ai_plan">Koç Planını Kaydetmek için Pro\'yu Yükselt</string>
+
+    <string name="camp_title">FİGHT CAMP GÜNLÜĞÜ</string>
+    <string name="camp_subtitle">Sparring hacmini, RPE hazırlığını takip edin ve salon raporlarını dışa aktarın.</string>
+    <string name="action_log_session">Drill Kaydet</string>
+    <string name="metric_rounds">RAUND</string>
+    <string name="metric_minutes">DAKİKA</string>
+    <string name="metric_avg_rpe">ORT. RPE</string>
+    <string name="action_export_csv">CSV Dışa Aktar</string>
+    <string name="action_export_json">JSON Dışa Aktar</string>
+    <string name="action_export_pdf">Hazırlık PDF\'i</string>
+    <string name="action_export_pdf_pro">Hazırlık PDF\'i (Pro)</string>
+    <string name="camp_empty_title">Henüz Kamp Oturumu Kaydedilmedi</string>
+    <string name="camp_empty_body">Hazırlık günlüğünüzü oluşturmak için Konsolda bir raund başlatın veya manuel olarak bir sparring drill\'i kaydedin.</string>
+    <string name="action_log_first_session">İlk Oturumu Kaydet</string>
+    <string name="session_stats_line">%1$d raund • %2$d dk • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">AI Fight Camp Koç planını, çoklu cihaz bulut senkronizasyonunu, sınırsız kombo bankalarını ve hazırlık PDF raporlarını açın.</string>
+    <string name="pro_pending_notice">Google Play satın alımınız onay bekliyor. Onaylandığında Pro otomatik olarak etkinleşir.</string>
+    <string name="pro_benefit_ai">AI Fight Camp Koç Planı &amp; Kombo Üreteci</string>
+    <string name="pro_benefit_sync">Google Oturumu ile Çoklu Cihaz Bulut Senkronizasyonu</string>
+    <string name="pro_benefit_pdf">Koç onaylı Fight Camp Hazırlık PDF raporları</string>
+    <string name="pro_benefit_unlimited">Sınırsız özel kombo bankası &amp; tempo zili piramitleri</string>
+    <string name="pro_plan_yearly_cta">Yıllık Pro — %1$s / yıl (En İyi Değer)</string>
+    <string name="pro_plan_monthly_cta">Aylık — %1$s</string>
+    <string name="pro_plan_lifetime_cta">Ömür Boyu — %1$s</string>
+    <string name="action_restore_purchases">Satın Alımları Geri Yükle</string>
+
+    <string name="debug_pro_preview_title">Hata Ayıklama / QA Pro Önizlemesi</string>
+    <string name="debug_pro_preview_subtitle">Pro özelliklerini çevrimdışı test etmek için yerel önizleme düğmesi.</string>
+
+    <string name="settings_title">AYARLAR &amp; SENK.</string>
+    <string name="settings_theme_label">Görünüm Teması</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_glove_tap">Her Yere Dokunma Eldiven Ring Kontrolü</string>
+    <string name="settings_cloud_sync_title">İsteğe Bağlı Bulut Senkronizasyonu</string>
+    <string name="cloud_signed_in_as">%1$s olarak oturum açıldı</string>
+    <string name="cloud_signed_out_hint" formatted="false">Ana zamanlayıcı ve günlükler %100 çevrimdışı çalışır. Cihazlar arasında senkronize etmek için isteğe bağlı olarak oturum açın.</string>
+    <string name="action_google_signin">Google ile Oturum Aç</string>
+    <string name="action_sign_out">Oturumu Kapat</string>
+    <string name="action_sync_now">Şimdi Senkronize Et</string>
+    <string name="action_privacy_policy">Gizlilik Politikası</string>
+
+    <string name="new_preset_title">YENİ RAUND ŞABLONU</string>
+    <string name="field_preset_name">Şablon adı</string>
+    <string name="field_rounds_count">Raundlar: %1$d</string>
+    <string name="field_round_minutes">Raund süresi: %1$d dk</string>
+    <string name="field_rest_seconds">Dinlenme aralığı: %1$d s</string>
+    <string name="field_tempo_bpm">Tempo zili: %1$d BPM</string>
+    <string name="field_pyramid_mode">Aşamalı Tempo Piramidi (Pro)</string>
+    <string name="action_save_and_load">Kaydet &amp; Konsola Yükle</string>
+
+    <string name="new_deck_title">YENİ KOMBO DESTESİ</string>
+    <string name="field_deck_name">Deste adı</string>
+    <string name="action_save_deck">Kombo Destesini Kaydet</string>
+
+    <string name="dialog_log_session_title">Fight Camp Drilli Kaydet</string>
+    <string name="field_session_title">Oturum başlığı</string>
+    <string name="field_session_minutes">Süre: %1$d dk</string>
+    <string name="field_session_rpe">Oturum RPE: %1$d / 10</string>
+    <string name="field_session_notes">Sparring veya teknik notları</string>
+    <string name="action_save_log">Günlüğü Kaydet</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">3x3 Gölge Boksu</string>
+    <string name="shortcut_3x3_long">3x3 Boks Zamanlayıcısını Başlat</string>
+    <string name="shortcut_5x3_short">5x3 Muay Thai</string>
+    <string name="shortcut_5x3_long">5x3 Muay Thai Zamanlayıcısını Başlat</string>
+    <string name="notif_channel_timer_name">CornerBell Aktif Raund</string>
+    <string name="notif_channel_timer_desc">Kilit ekranı raund zamanlayıcısı ve sesli komut kontrolleri.</string>
+    <string name="widget_description">Hızlı başlatma boks &amp; MMA raund zamanlayıcısı ve kamp özeti.</string>
+    <string name="widget_sessions_badge">%1$d günlük</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">Zili Başlat</string>
+</resources>

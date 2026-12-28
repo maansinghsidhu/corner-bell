@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_bell_notif"
+        android:shortcutId="quick_shadowbox_3x3"
+        android:shortcutLongLabel="@string/shortcut_3x3_long"
+        android:shortcutShortLabel="@string/shortcut_3x3_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.northfield.cornerbell.MainActivity"
+            android:targetPackage="com.northfield.cornerbell">
+            <extra
+                android:name="extra_quick_preset_id"
+                android:value="preset_boxing_pro" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_bell_notif"
+        android:shortcutId="quick_muay_thai_5x3"
+        android:shortcutLongLabel="@string/shortcut_5x3_long"
+        android:shortcutShortLabel="@string/shortcut_5x3_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.northfield.cornerbell.MainActivity"
+            android:targetPackage="com.northfield.cornerbell">
+            <extra
+                android:name="extra_quick_preset_id"
+                android:value="preset_muay_thai" />
+        </intent>
+    </shortcut>
+</shortcuts>

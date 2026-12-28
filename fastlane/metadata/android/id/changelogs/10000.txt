@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Timer round peredupan AudioFocus aman musik dengan bel kuningan & klaper 10s
+• Kanvas Cincin Round Radial ramah sarung tangan & teleprompter kombo Markov langsung
+• Matriks Linimasa Round, preset kustom, dan catatan kamp CSV/JSON
+• Kontrol layar kunci, Ubin Pengaturan Cepat & Widget Beranda Glance
+• Pro Opsional: Pelatih Kamp AI, Sinkronisasi Cloud & Laporan PDF Kesiapan

@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Music-safe AudioFocus ducking round timer with brass bell & 10s clapper
+• Glove-friendly Radial Round Ring Canvas & live Markov combo teleprompter
+• Round Timeline Matrix, custom presets, and CSV/JSON camp logs
+• Lock-screen controls, Quick Settings Tile & Glance Home Widget
+• Optional Pro: AI Fight Camp Coach, Cloud Sync & Readiness PDF reports

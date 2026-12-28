@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tab_console">Console</string>
+    <string name="tab_matrix">Matrice</string>
+    <string name="tab_combos">Combos</string>
+    <string name="tab_camp">Camp</string>
+
+    <string name="badge_pro_active">PRO ACTIF</string>
+    <string name="badge_upgrade_pro">PASS PRO</string>
+    <string name="cd_pro_pass">Ouvir le Pass Pro CornerBell</string>
+    <string name="cd_settings">Ouvrir les Paramètres et la Synthèse Cloud</string>
+    <string name="cd_delete_preset">Supprimer le préréglage personnalisé</string>
+    <string name="cd_load_preset">Charger le préréglage dans la console</string>
+    <string name="cd_delete_deck">Supprimer le deck personnalisé</string>
+    <string name="cd_activate_deck">Activer le deck de combinaisons</string>
+    <string name="cd_delete_session">Supprimer la session de camp</string>
+
+    <string name="phase_ready">PRÊT</string>
+    <string name="phase_prep">EN PLACE</string>
+    <string name="phase_round_num">ROUND %1$d / %2$d</string>
+    <string name="phase_warning_10s">CLAPPER 10S</string>
+    <string name="phase_rest">REPOS AU COIN</string>
+    <string name="phase_completed">FIN DU ROUND</string>
+
+    <string name="glove_tap_hint">Touchez le ring pour Démarrer/Pause • Maintenez pour Réinitialiser</string>
+    <string name="label_active_round_matrix">MATRICE ACTIVE</string>
+    <string name="label_active_combo_deck">DECK D\'ANNONCE</string>
+    <string name="preset_compact_stats">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+
+    <string name="action_start_round">SONNER LE DEBUT</string>
+    <string name="action_pause_round">METTRE EN PAUSE</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Reprendre</string>
+    <string name="action_skip">Passer</string>
+    <string name="action_stop">Arrêter</string>
+    <string name="action_next_combo">Combo</string>
+    <string name="action_reset">Réinitialiser</string>
+    <string name="action_cancel">Annuler</string>
+
+    <string name="toggle_music_ducking">Atténuation Musicale</string>
+    <string name="toggle_voice_callouts">Annonces Vocales</string>
+    <string name="toggle_tempo_bell_bpm">Tempo %1$d BPM</string>
+    <string name="console_telemetry_footer">Combos annoncés : %1$d • Suivant : %2$s</string>
+
+    <string name="matrix_title">MATRICE DE CHRONOGRAMME</string>
+    <string name="matrix_subtitle">Configurez les blocs de rounds, l\'avertissement 10s et le tempo.</string>
+    <string name="action_new_preset">Nouveau Préréglage</string>
+    <string name="matrix_total_minutes">Total %1$d:%2$02d</string>
+    <string name="matrix_legend_line">Prépa %1$ds • Travail %2$ds • Clapper %3$ds • Repos %4$ds</string>
+    <string name="badge_pyramid_pro">PYRAMIDE PRO</string>
+    <string name="preset_detail_line">%1$d rounds • %2$ds travail / %3$ds repos • %4$d BPM</string>
+
+    <string name="combos_title">DECKS DE COMBINAISONS</string>
+    <string name="combos_subtitle">Séquences de frappe de Markov avec indices de garde et de défense.</string>
+    <string name="action_new_deck">Nouveau Deck</string>
+    <string name="action_roll_combo">Tirer un Combo</string>
+    <string name="label_callout_cadence_sec">Cadence d\'annonce : %1$.1f s</string>
+    <string name="label_defense_cue_pct" formatted="false">Fréquence de défense : %1$d%%</string>
+    <string name="deck_meta_line">%1$d coups • %2$.1f s cadence</string>
+
+    <string name="ai_coach_title">Coach IA de Camp</string>
+    <string name="ai_coach_subtitle">Propulsé par Gemini 2.5 Flash pour transformer vos notes en matrices et decks.</string>
+    <string name="ai_coach_prompt_label">Objectif ou axe de sparring</string>
+    <string name="ai_coach_prompt_hint">ex. Contres de gaucher, genoux en clinch Muay Thai</string>
+    <string name="action_generate_ai_plan">Générer le Plan Coach</string>
+    <string name="action_apply_ai_plan">Enregistrer &amp; Charger la Console</string>
+    <string name="action_unlock_apply_ai_plan">Débloquer Pro pour Enregistrer</string>
+
+    <string name="camp_title">JOURNAL DE CAMP</string>
+    <string name="camp_subtitle">Suivez le volume de sparring, la préparation RPE et exportez vos rapports.</string>
+    <string name="action_log_session">Enregistrer l\'Exercice</string>
+    <string name="metric_rounds">ROUNDS</string>
+    <string name="metric_minutes">MINUTES</string>
+    <string name="metric_avg_rpe">RPE MOY</string>
+    <string name="action_export_csv">Exporter en CSV</string>
+    <string name="action_export_json">Exporter en JSON</string>
+    <string name="action_export_pdf">PDF de Préparation</string>
+    <string name="action_export_pdf_pro">PDF de Préparation (Pro)</string>
+    <string name="camp_empty_title">Aucune Session Enregistrée</string>
+    <string name="camp_empty_body">Lancez un round dans la console ou enregistrez un entraînement pour créer votre historique.</string>
+    <string name="action_log_first_session">Enregistrer la Première Session</string>
+    <string name="session_stats_line">%1$d rounds • %2$d min • RPE %3$d/10 • %4$d BPM</string>
+
+    <string name="pro_sheet_title">CORNERBELL PRO</string>
+    <string name="pro_sheet_subtitle">Débloquez le Coach IA, la synchro cloud, les decks illimités et les rapports PDF.</string>
+    <string name="pro_pending_notice">Votre achat Google Play est en attente de confirmation. Déblocage automatique dès validation.</string>
+    <string name="pro_benefit_ai">Plan Coach IA &amp; Générateur de Combos</string>
+    <string name="pro_benefit_sync">Synchronisation Cloud via Google Sign-In</string>
+    <string name="pro_benefit_pdf">Rapports PDF de préparation prêts pour les entraîneurs</string>
+    <string name="pro_benefit_unlimited">Decks de combos &amp; pyramides de tempo illimités</string>
+    <string name="pro_plan_yearly_cta">Pro Annuel — %1$s / an (Meilleure Offre)</string>
+    <string name="pro_plan_monthly_cta">Mensuel — %1$s</string>
+    <string name="pro_plan_lifetime_cta">À vie — %1$s</string>
+    <string name="action_restore_purchases">Restaurer les Achats</string>
+
+    <string name="debug_pro_preview_title">Débogage / Aperçu Pro</string>
+    <string name="debug_pro_preview_subtitle">Bouton de test local hors ligne pour les fonctionnalités Pro.</string>
+
+    <string name="settings_title">PARAMÈTRES &amp; SYNCHRO</string>
+    <string name="settings_theme_label">Thème d\'Affichage</string>
+    <string name="settings_dynamic_color">Couleur Dynamique Material You</string>
+    <string name="settings_glove_tap">Contrôle Tactile Intégral pour Gants</string>
+    <string name="settings_cloud_sync_title">Synchronisation Cloud Optionnelle</string>
+    <string name="cloud_signed_in_as">Connecté en tant que %1$s</string>
+    <string name="cloud_signed_out_hint" formatted="false">Le chronomètre fonctionne 100% hors ligne. Connectez-vous pour synchroniser vos appareils.</string>
+    <string name="action_google_signin">Connexion Google</string>
+    <string name="action_sign_out">Se Déconnecter</string>
+    <string name="action_sync_now">Synchroniser Maintenant</string>
+    <string name="action_privacy_policy">Politique de Confidentialité</string>
+
+    <string name="new_preset_title">NOUVEAU PRÉRÉGLAGE DE ROUND</string>
+    <string name="field_preset_name">Nom du préréglage</string>
+    <string name="field_rounds_count">Rounds : %1$d</string>
+    <string name="field_round_minutes">Durée du round : %1$d min</string>
+    <string name="field_rest_seconds">Intervalle de repos : %1$d s</string>
+    <string name="field_tempo_bpm">Cloche de tempo : %1$d BPM</string>
+    <string name="field_pyramid_mode">Pyramide de Tempo Progressive (Pro)</string>
+    <string name="action_save_and_load">Enregistrer &amp; Charger la Console</string>
+
+    <string name="new_deck_title">NOUVEAU DECK DE COMBOS</string>
+    <string name="field_deck_name">Nom du deck</string>
+    <string name="action_save_deck">Enregistrer le Deck</string>
+
+    <string name="dialog_log_session_title">Enregistrer l\'Exercice de Camp</string>
+    <string name="field_session_title">Titre de la session</string>
+    <string name="field_session_minutes">Durée : %1$d min</string>
+    <string name="field_session_rpe">RPE de session : %1$d / 10</string>
+    <string name="field_session_notes">Notes de sparring ou de technique</string>
+    <string name="action_save_log">Enregistrer</string>
+
+    <string name="tile_quick_round_label">CornerBell 3x3</string>
+    <string name="shortcut_3x3_short">Shadowbox 3x3</string>
+    <string name="shortcut_3x3_long">Lancer le Chrono Boxe 3x3</string>
+    <string name="shortcut_5x3_short">Muay Thai 5x3</string>
+    <string name="shortcut_5x3_long">Lancer le Chrono Muay Thai 5x3</string>
+    <string name="notif_channel_timer_name">Round Actif CornerBell</string>
+    <string name="notif_channel_timer_desc">Chrono sur l\'écran de verrouillage et commandes audio.</string>
+    <string name="widget_description">Chrono rapide Boxe &amp; MMA et résumé de camp.</string>
+    <string name="widget_sessions_badge">%1$d sessions</string>
+    <string name="widget_format_line">%1$dR x %2$d:%3$02d • %4$d BPM</string>
+    <string name="widget_start_round">Sonner le Début</string>
+</resources>

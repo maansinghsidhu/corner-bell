@@ -1,0 +1,6 @@
+CornerBell 1.0.0:
+• Cronômetro com atenuação de áudio segura, sino de bronze e clapper de 10s
+• Anel radial para luvas e teleprompter de combos ao vivo com cadeias de Markov
+• Matriz de cronograma de rounds, predefinições e registros CSV/JSON
+• Controles na tela de bloqueio, Quick Settings Tile e Widget Glance
+• Pro opcional: Treinador IA de camp, sincronização cloud e relatórios PDF
