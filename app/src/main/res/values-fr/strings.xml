@@ -112,7 +112,7 @@
     <string name="field_preset_name">Nom du préréglage</string>
     <string name="field_rounds_count">Rounds : %1$d</string>
     <string name="field_round_minutes">Durée du round : %1$d min</string>
-    <string name="field_rest_seconds">Intervalle de repos : %1$s s</string>
+    <string name="field_rest_seconds">Intervalle de repos : %1$d s</string>
     <string name="field_tempo_bpm">Cloche de tempo : %1$d BPM</string>
     <string name="field_pyramid_mode">Pyramide de Tempo Progressive (Pro)</string>
     <string name="action_save_and_load">Enregistrer &amp; Charger la Console</string>
