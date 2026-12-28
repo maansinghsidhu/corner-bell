@@ -20,6 +20,7 @@ import com.northfield.cornerbell.domain.model.ComboDeck
 import com.northfield.cornerbell.domain.model.RoundPreset
 import com.northfield.cornerbell.domain.model.SessionSource
 import com.northfield.cornerbell.domain.model.TimerPhase
+import java.util.UUID
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -28,10 +29,8 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
-import java.util.UUID
 
 class CornerBellCoordinator(context: Context) {
     private val appContext = context.applicationContext

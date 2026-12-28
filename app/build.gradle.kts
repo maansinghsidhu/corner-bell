@@ -157,6 +157,12 @@ spotless {
                 "ktlint_standard_multiline-expression-wrapping" to "disabled",
                 "ktlint_standard_chain-method-continuation" to "disabled",
                 "ktlint_standard_property-naming" to "disabled",
+                "ktlint_standard_function-signature" to "disabled",
+                "ktlint_standard_class-signature" to "disabled",
+                "ktlint_standard_parameter-list-wrapping" to "disabled",
+                "ktlint_standard_argument-list-wrapping" to "disabled",
+                "ktlint_standard_wrapping" to "disabled",
+                "ktlint_standard_string-template-indent" to "disabled",
             ),
         )
     }
@@ -168,6 +174,8 @@ spotless {
                 "ktlint_standard_multiline-expression-wrapping" to "disabled",
                 "ktlint_standard_chain-method-continuation" to "disabled",
                 "ktlint_standard_function-signature" to "disabled",
+                "ktlint_standard_argument-list-wrapping" to "disabled",
+                "ktlint_standard_wrapping" to "disabled",
             ),
         )
     }

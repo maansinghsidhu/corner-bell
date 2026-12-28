@@ -189,8 +189,8 @@ class PlayBillingManager(context: Context) : PurchasesUpdatedListener {
                 .build()
         }
         val params = QueryProductDetailsParams.newBuilder().setProductList(products).build()
-        billingClient.queryProductDetailsAsync(params) { queryResult ->
-            if (queryResult.billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
+        billingClient.queryProductDetailsAsync(params) { billingResult, queryResult ->
+            if (billingResult.responseCode == BillingClient.BillingResponseCode.OK) {
                 val fetched = queryResult.productDetailsList
                 val updatedMap = productDetailsMap.toMutableMap()
                 val updatedPrices = _state.value.pricesByProductId.toMutableMap()
