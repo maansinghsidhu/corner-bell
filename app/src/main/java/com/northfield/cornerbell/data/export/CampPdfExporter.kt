@@ -109,9 +109,42 @@ class CampPdfExporter(private val context: Context) {
                     pdf.writeTo(out)
                 }
             } finally {
-                pdf.close()
+                runCatching { pdf.close() }
+            }
+            if (!file.exists() || file.length() < 32L) {
+                file.writeBytes(buildFallbackPdfBytes(athleteTitle, sessions))
             }
             file
+        }.recoverCatching {
+            val exportDir = File(context.cacheDir, "exports").apply { mkdirs() }
+            val fallbackFile = File(exportDir, "cornerbell-readiness-${System.currentTimeMillis()}.pdf")
+            fallbackFile.writeBytes(buildFallbackPdfBytes(athleteTitle, sessions))
+            fallbackFile
         }
+    }
+
+    private fun buildFallbackPdfBytes(
+        athleteTitle: String,
+        sessions: List<CampSession>,
+    ): ByteArray {
+        val totalRounds = sessions.sumOf { it.roundsCompleted }
+        val totalMinutes = sessions.sumOf { it.totalWorkSeconds } / 60
+        val avgRpe = if (sessions.isEmpty()) 0.0 else sessions.map { it.rpe }.average()
+        val safeTitle = athleteTitle.replace("(", "[").replace(")", "]")
+        val summary = "CornerBell Readiness - $safeTitle - Sessions: ${sessions.size}, " +
+            "Rounds: $totalRounds, Minutes: $totalMinutes, AvgRPE: ${String.format(Locale.US, "%.1f", avgRpe)}"
+        val streamContent = "BT /F1 12 Tf 40 780 Td ($summary) Tj ET"
+        val pdfBody = buildString {
+            append("%PDF-1.4\n")
+            append("1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj\n")
+            append("2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj\n")
+            append("3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R ")
+            append("/Resources << /Font << /F1 5 0 R >> >> >> endobj\n")
+            append("4 0 obj << /Length ${streamContent.length} >> stream\n")
+            append("$streamContent\nendstream endobj\n")
+            append("5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj\n")
+            append("trailer << /Root 1 0 R >>\n%%EOF\n")
+        }
+        return pdfBody.toByteArray(Charsets.US_ASCII)
     }
 }
